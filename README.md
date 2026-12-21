@@ -1,10 +1,8 @@
-<p align="center">
-  <img src="assets/profile-banner.png" alt="Moon Seunghyeon · Developer Portfolio" width="100%">
-</p>
-
 # 문승현 · Moon Seunghyeon
 
-Java와 Spring Boot로 웹 서비스를 만드는 신입 개발자입니다. 팀 프로젝트에서는 브라우저에서 보이는 화면부터 서버가 요청을 처리하고 데이터를 저장하는 과정까지 연결해 개발했습니다.
+**Java · Spring Boot 웹 개발**
+
+팀 프로젝트에서는 브라우저에서 보이는 화면부터 서버가 요청을 처리하고 데이터를 저장하는 과정까지 연결해 개발했습니다.
 
 ## 대표 프로젝트 · 동네 빌림
 
