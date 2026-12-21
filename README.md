@@ -6,7 +6,7 @@
 ![Java](https://img.shields.io/badge/Java-B74629?style=flat-square)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-386C24?style=flat-square&logo=springboot&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=28231A)
-![React (실습)](https://img.shields.io/badge/React_%C2%B7_%EC%8B%A4%EC%8A%B5-B5E9F8?style=flat-square&logo=react&logoColor=184358)
+![React](https://img.shields.io/badge/React-B5E9F8?style=flat-square&logo=react&logoColor=184358)
 ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)
 
 [📌 프로젝트 요약](#프로젝트-한눈에) · [🏕️ 팀 프로젝트](#팀-프로젝트) · [🧩 개인 프로젝트](#개인-프로젝트) · [🛠️ 기술 스택](#기술-스택)
