@@ -1,7 +1,7 @@
 # 문승현 · Moon Seunghyeon
 
-**Java와 Spring Boot로 웹 서비스를 만드는 문승현입니다.**  
-사용자가 접수 여부를 몰라 같은 버튼을 다시 누르는 것처럼, 웹에서 겪는 작은 불편을 줄이는 데 관심이 있습니다. 문제가 생기면 같은 상황을 재현해 원인을 찾고, 고친 이유를 팀에 설명할 수 있는 개발자가 되고 싶습니다.
+안녕하세요. **컴퓨터공학을 전공하고 Java와 Spring Boot를 중심으로 웹 개발을 해온 문승현입니다.**  
+팀 프로젝트에서는 역할을 나눠 하나의 서비스를 만들었고, 개인 프로젝트에서는 필요한 기능을 직접 정하고 구현했습니다. 이곳에는 그 과정에서 제가 맡은 일과 구현하면서 내린 결정을 코드와 함께 정리했습니다.
 
 ![Java](https://img.shields.io/badge/Java-B74629?style=flat-square)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-386C24?style=flat-square&logo=springboot&logoColor=white)
