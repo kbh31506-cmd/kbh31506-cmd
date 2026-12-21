@@ -8,7 +8,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=28231A)
 ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)
 
-[🏕️ 팀 프로젝트](#팀-프로젝트) · [🧩 개인 프로젝트](#개인-프로젝트) · [🛠️ 사용 기술](#사용-기술)
+[📌 프로젝트 요약](#프로젝트-한눈에) · [🏕️ 팀 프로젝트](#팀-프로젝트) · [🧩 개인 프로젝트](#개인-프로젝트) · [🛠️ 기술 스택](#기술-스택)
 
 ## 프로젝트 한눈에
 
@@ -50,6 +50,8 @@
 - **해결:** 서버에 저장된 주문 상태를 다시 확인합니다. 이미 끝난 주문의 새 결제는 시작하지 않고, 같은 승인 요청이 다시 들어오면 첫 승인 결과를 돌려줍니다.
 - **결과:** 완료된 주문에 대해 결제사에 같은 승인을 다시 요청하지 않습니다. [결제 연동 커밋](https://github.com/CBY000724/share-platform/commit/2cedd10691e97a613911fcdbfed301684208cb06)
 
+[↑ Overview 상단](https://github.com/kbh31506-cmd) · [📌 프로젝트 요약](#프로젝트-한눈에)
+
 ---
 
 ## 개인 프로젝트
@@ -67,11 +69,21 @@
 
 ---
 
-## 사용 기술
+## 기술 스택
 
-| 구분 | 실제 사용한 기술 |
+### 프로젝트에서 사용
+
+| 분야 | 기술 |
 | :--- | :--- |
-| 🟢 **웹 애플리케이션** | Java · Spring Boot · Spring Data JPA · Thymeleaf · Python · Django |
-| 🟡 **웹 화면** | HTML · CSS · JavaScript |
-| 🔵 **데이터베이스** | H2(팀 프로젝트 개발·테스트) · MySQL(개인 A/S 프로젝트) |
-| 🟠 **협업** | Git · GitHub |
+| **언어 · 웹** | ![Java](https://img.shields.io/badge/Java-B74629?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=28231A) ![HTML5](https://img.shields.io/badge/HTML5-BA411B?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-2858AD?style=flat-square&logo=css&logoColor=white) |
+| **프레임워크 · 화면 템플릿** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-386C24?style=flat-square&logo=springboot&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-256A4B?style=flat-square&logo=spring&logoColor=white) ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-175E4B?style=flat-square&logo=thymeleaf&logoColor=white) ![Django](https://img.shields.io/badge/Django-185540?style=flat-square&logo=django&logoColor=white) |
+| **데이터베이스** | ![H2](https://img.shields.io/badge/H2-335C94?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-266481?style=flat-square&logo=mysql&logoColor=white) |
+| **버전 관리 · 협업** | ![Git](https://img.shields.io/badge/Git-B63D22?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-354052?style=flat-square&logo=github&logoColor=white) |
+
+H2는 ‘동네 빌림’의 개발·테스트 환경에서, MySQL은 개인 A/S 프로젝트에서 사용했습니다.
+
+### 교육 과정에서 실습
+
+![Oracle](https://img.shields.io/badge/Oracle-AB302D?style=flat-square) ![React](https://img.shields.io/badge/React-B5E9F8?style=flat-square&logo=react&logoColor=28231A) ![Node.js](https://img.shields.io/badge/Node.js-397A3E?style=flat-square&logo=nodedotjs&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-F6C653?style=flat-square&logo=linux&logoColor=28231A) ![AWS](https://img.shields.io/badge/AWS-C77816?style=flat-square) ![Flutter](https://img.shields.io/badge/Flutter-166E9C?style=flat-square&logo=flutter&logoColor=white)
+
+[↑ Overview 상단](https://github.com/kbh31506-cmd) · [📌 프로젝트 요약](#프로젝트-한눈에)
