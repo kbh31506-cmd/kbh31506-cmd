@@ -17,7 +17,6 @@
 | :--- | :--- | :--- |
 | 🏕️ **동네 빌림** · 팀 | 기간별 후기·평점, 찜 목록, 토스페이먼츠 테스트 결제 | [팀 저장소](https://github.com/CBY000724/share-platform) · [내 구현](https://github.com/CBY000724/share-platform/blob/feature/review-new/README.md) |
 | 🧰 **A/S 접수 관리** · 개인 | 접수 등록, 첨부 사진, 처리 상태 관리 | [프로젝트 설명](#개인-프로젝트) |
-| 🐶 **DogTest** · 개인 | 모바일 화면과 동작 줄이기 설정을 고려한 디지털 카드 | [소스 코드](https://github.com/kbh31506-cmd/DogTest) |
 
 ---
 
@@ -63,10 +62,6 @@
 - **구현 포인트:** 상태만 수정할 때 새 사진을 올리지 않아도 기존 첨부 사진이 유지되도록 처리했습니다.
 - **사용 기술:** Python · Django · MySQL
 
-### 🐶 DogTest
-
-- **기능:** HTML·CSS·JavaScript로 만든 반려견 디지털 카드. 모바일 화면과 운영체제의 동작 줄이기 설정을 고려했습니다.
-- [소스 코드 보기](https://github.com/kbh31506-cmd/DogTest)
 
 ---
 
