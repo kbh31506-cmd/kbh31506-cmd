@@ -15,7 +15,7 @@
 
 | 프로젝트 | 내가 맡은 일 | 바로 보기 |
 | :--- | :--- | :--- |
-| 🏕️ **동네 빌림** · 팀 | 기간별 후기·평점, 찜 목록, 토스페이먼츠 테스트 결제 | [팀 저장소](https://github.com/CBY000724/share-platform) · [내 구현](https://github.com/CBY000724/share-platform/blob/feature/review-new/README.md) |
+| 🏕️ **동네 빌림** · 팀 | 기간별 후기·평점, 찜 목록, 토스페이먼츠 테스트 결제 | [팀 저장소](https://github.com/CBY000724/share-platform) · [내 담당 파트](https://github.com/CBY000724/share-platform/blob/feature/review-new/README.md#담당-기능) · [작업 브랜치](https://github.com/CBY000724/share-platform/tree/feature/review-new) |
 | 🧰 **A/S 접수 관리** · 개인 | 접수 등록·조회, 사진 첨부, 처리 상태 변경·집계 | [개인 저장소](https://github.com/kbh31506-cmd/moonProject1) · [구현 상세](#개인-프로젝트) |
 
 ---
@@ -30,9 +30,11 @@
 | **이용 흐름** | 물품 검색 → 대여 신청·승인 → 결제 → 반납 → 후기 작성 |
 | **서버·데이터** | Java · Spring Boot · Spring Data JPA · H2(개발·테스트) |
 | **화면·외부 연동** | Thymeleaf · JavaScript · 토스페이먼츠 테스트 API |
-| **바로 보기** | [팀 전체 코드](https://github.com/CBY000724/share-platform) · [내 구현 상세 README](https://github.com/CBY000724/share-platform/blob/feature/review-new/README.md) |
+| **바로 보기** | [팀 전체 코드](https://github.com/CBY000724/share-platform) · [내 담당 파트](https://github.com/CBY000724/share-platform/blob/feature/review-new/README.md#담당-기능) · [작업 브랜치](https://github.com/CBY000724/share-platform/tree/feature/review-new) |
 
 **👤 내가 맡은 기능**
+
+[후기 작성](https://github.com/CBY000724/share-platform/blob/feature/review-new/project/src/main/java/com/example/project/review/service/ReviewService.java) · [기간별 평점](https://github.com/CBY000724/share-platform/blob/feature/review-new/project/src/main/resources/static/js/review/review-summary.js) · [테스트 결제](https://github.com/CBY000724/share-platform/blob/feature/review-new/project/src/main/java/com/example/project/payment/service/RentalPaymentService.java) · [찜 목록 PR #130](https://github.com/CBY000724/share-platform/pull/130)
 
 | 기능 | 구현 내용 | 코드 |
 | :--- | :--- | :--- |
