@@ -72,19 +72,19 @@
 
 아래 항목을 클릭하면 문제 상황과 해결 방법을 확인할 수 있습니다.
 
-<details><summary><b>ShiftMate</b>　·　자정을 넘긴 근무시간 계산 (설계 사례)　<sub>상세 보기 ▾</sub></summary>
+<details><summary><b>ShiftMate:</b> 자정을 넘겨 근무할 때 근무시간 계산 (설계) <sub>상세 보기 ▾</sub></summary>
 <p>월요일 22시 출근과 화요일 02시 퇴근처럼 자정을 넘기는 근무시간을 정확히 산정하도록 날짜를 포함한 시각 차이에서 휴게시간을 빼는 방식으로 설계했습니다.</p>
 <p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/shiftmate/NOTES.md">개발 노트 보기 →</a></p>
 </details>
-<details><summary><b>동네 빌림</b>　·　조회 응답이 뒤늦게 도착할 때　<sub>상세 보기 ▾</sub></summary>
+<details><summary><b>동네 빌림:</b> 후기 조회 기간을 빠르게 바꾸면 이전 결과가 표시되는 문제 <sub>상세 보기 ▾</sub></summary>
 <p>최근 30일을 누른 직후 최근 6개월을 선택했습니다. 마지막 요청의 결과만 평점과 후기 수에 함께 반영합니다.</p>
 <p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/rental/NOTES.md">개발 노트 보기 →</a></p>
 </details>
-<details><summary><b>A/S 접수 관리</b>　·　수리 상태를 바꿀 때 사진 유지　<sub>상세 보기 ▾</sub></summary>
+<details><summary><b>A/S 접수 관리:</b> 처리 상태를 바꿔도 기존 사진을 유지하는 방법 <sub>상세 보기 ▾</sub></summary>
 <p>처리 상태만 변경하는 경우 기존 첨부 파일의 경로를 유지하고, 새 사진을 첨부할 때만 경로를 교체합니다.</p>
 <p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/service/NOTES.md">개발 노트 보기 →</a></p>
 </details>
-<details><summary><b>졸업작품</b>　·　영상에서 동일한 방문자를 구분하는 방법　<sub>상세 보기 ▾</sub></summary>
+<details><summary><b>졸업작품:</b> 영상 속 같은 사람을 여러 번 세지 않도록 처리 <sub>상세 보기 ▾</sub></summary>
 <p>이전 프레임의 탐지 영역과 현재 탐지 영역을 IoU로 비교해 방문자를 추적하는 방식을 구현했습니다.</p>
 <p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/README.md">프로젝트 상세 보기 →</a></p>
 </details>
