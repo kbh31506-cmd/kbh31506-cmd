@@ -18,7 +18,7 @@
 
 ## 결제
 
-소유자 대여 승인 이후 결제를 진행하고 서버가 주문 정보와 금액을 확인하여 토스페이먼츠 테스트 결제 승인 API를 연동합니다. 승인 결과에 따라 대여 상태가 변경됩니다.
+소유자 대여 승인 이후 결제를 진행합니다. 실제 승인 흐름에서는 서버가 주문 정보와 금액을 확인해 토스페이먼츠 승인 API를 호출하며, 이미 처리된 주문은 재승인을 요청하지 않습니다. 시연 모드는 실제 카드 승인 대신 완료 요청으로 대여 상태를 변경합니다.
 
 [후기 PR](https://github.com/CBY000724/share-platform/pull/144) · [찜 PR](https://github.com/CBY000724/share-platform/pull/130) · [결제 관련 커밋](https://github.com/CBY000724/share-platform/commit/2cedd10691e97a613911fcdbfed301684208cb06)
 
