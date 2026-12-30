@@ -1,0 +1,21 @@
+# ShiftMate | 실행 화면
+
+아래는 팀 배포가 아닌 별도 학습용 프로토타입을 로컬에서 실행한 화면입니다.
+
+## 점주 웹 - 출결 검수
+
+![출결 검수](attendance-web.png)
+
+## 직원 앱 - 근태 기록
+
+<img src="attendance-mobile.png" width="290" alt="직원 앱의 승인된 근태 기록">
+
+## 업무 체크리스트와 인수인계
+
+![점주 웹 업무 관리](handover-web.png)
+
+<img src="handover-mobile.png" width="290" alt="직원 앱 체크리스트">
+
+실제 GPS·QR 환경 검증 및 팀 운영 배포는 확인되지 않았습니다.
+
+[프로젝트 상세](../../README.md)
