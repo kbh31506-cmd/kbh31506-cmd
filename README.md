@@ -10,13 +10,13 @@
 
 ---
 
-## About Me
+## 👤 About Me
 
 - **Java · Spring Boot**를 중심으로 사용자 요청부터 데이터베이스 처리, 화면 반영까지 연결합니다.
 - 후기 작성 조건, 결제 승인, 조회 순서와 같은 예외 상황을 고려하며 문제의 원인을 찾습니다.
 - Django 기반 개인 웹 프로젝트와 Python 기반 영상 처리 졸업작품을 개발한 경험이 있습니다.
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 <table>
 <tr><td align="center" width="132"><b>Backend</b></td><td width="426"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-java.svg" alt="Java" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-spring.svg" alt="Spring Boot" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-python.svg" alt="Python" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-django.svg" alt="Django" height="25"></td></tr>
@@ -25,7 +25,11 @@
 <tr><td align="center" width="132"><b>Data &amp; Tools</b></td><td width="426"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-mysql.svg" alt="MySQL" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-hibernate.svg" alt="Hibernate" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-git.svg" alt="Git" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-github.svg" alt="GitHub" height="25"></td></tr>
 <tr><td align="center" width="132"><b>Vision</b></td><td width="426"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-cplusplus.svg" alt="C++" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-opencv.svg" alt="OpenCV" height="25"></td></tr>
 </table>
-<h2 align="center">Projects</h2>
+
+<a name="projects"></a>
+
+## 📂 Projects
+
 <p align="center"><sub>실제 로컬 실행 화면을 사용했으며, ShiftMate는 별도 학습용 프로토타입입니다. 졸업작품 그림은 처리 흐름 설명도입니다.</sub></p>
 <table align="center">
 <tr>
@@ -61,7 +65,11 @@
 </td>
 </tr>
 </table>
-<h2 align="center">문제 해결 기록</h2>
+
+<a name="문제-해결-기록"></a>
+
+## 🔍 문제 해결 기록
+
 <details><summary><b>ShiftMate</b>　·　자정을 넘긴 근무시간 계산 (설계 사례)</summary>
 <p>월요일 22시 출근과 화요일 02시 퇴근처럼 자정을 넘기는 근무시간을 정확히 산정하도록 날짜를 포함한 시각 차이에서 휴게시간을 빼는 방식으로 설계했습니다.</p>
 <p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/shiftmate/NOTES.md">개발 노트 보기 →</a></p>
@@ -79,12 +87,12 @@
 <p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/README.md">프로젝트 상세 보기 →</a></p>
 </details>
 
-## Additional Work
+## 📚 Additional Work
 
 - [4stepProject](https://github.com/kbh31506-cmd/4stepProject) · Spring Boot, MyBatis, H2 기반 영화 목록 웹 실습. GitHub Actions에서 테스트와 실행 JAR 빌드까지 구성했습니다.
 - [전체 저장소 보기 →](https://github.com/kbh31506-cmd?tab=repositories)
 
-## Currently
+## 📌 Currently
 
 - ShiftMate 팀 프로젝트 진행 및 출퇴근·근태, 업무 인수인계 기능 준비
 - 기존 프로젝트의 실행 자료와 문제 해결 과정 정리
