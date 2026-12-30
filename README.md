@@ -57,7 +57,7 @@
 <p align="center"><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/service/docs/demo/README.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/efd77a6db2a0c13102c4f4355f240346bdf308db/assets/icons/go-test.svg" alt="실행 화면" height="26"></a> <a href="https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@ebfd4a8552d06a4118864bac9fc82f2f175203d8/projects/service/docs/portfolio/portfolio.pdf"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/d63c4ae1685597685d4a0cad09efa0d15663722f/assets/icons/go-portfolio-service.svg" alt="포트폴리오 PDF" height="26"></a> <a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/service/NOTES.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/db7b95b8bac6215988f94f5df469453ba6226bc0/assets/icons/go-notes.svg" alt="개발 노트" height="26"></a></p>
 </td>
 <td align="center" valign="top" width="50%">
-<p align="center"><b><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/README.md">매장 방문자 집계</a></b><br><sub>졸업작품 · 컴퓨터 비전</sub></p>
+<p align="center"><b><a href="https://github.com/kbh31506-cmd/Graduation_Project">매장 방문자 집계</a></b><br><sub>졸업작품 · 컴퓨터 비전</sub></p>
 <p align="center"><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/docs/demo/README.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/ebfd4a8552d06a4118864bac9fc82f2f175203d8/projects/vision/docs/demo/cover.jpg" alt="매장 방문자 집계 처리 흐름 설명도" width="96%"></a></p>
 <p align="center"><b>실시간 웹카메라 영상 기반 집계</b><br><sub>YOLOv4 사람 탐지 및 IoU 기반 추적<br>방문자 수와 체류시간 집계</sub></p>
 <p align="center"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-python.svg" alt="Python" height="23"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-opencv.svg" alt="OpenCV" height="23"></p>
@@ -84,7 +84,7 @@
 </details>
 <details><summary><b>졸업작품:</b> 영상 속 같은 사람을 여러 번 세지 않도록 처리 <sub>상세 보기 ▾</sub></summary>
 <p>이전 프레임의 탐지 영역과 현재 탐지 영역을 IoU로 비교해 방문자를 추적하는 방식을 구현했습니다.</p>
-<p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/README.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/43a6325c0f5ceb939565bceb045c030bf2e190bd/assets/icons/text-project-detail.svg" alt="프로젝트 상세 보기 →" height="22"></a></p>
+<p><a href="https://github.com/kbh31506-cmd/Graduation_Project"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/43a6325c0f5ceb939565bceb045c030bf2e190bd/assets/icons/text-project-detail.svg" alt="프로젝트 상세 보기 →" height="22"></a></p>
 </details>
 
 ## 📚 Additional Work
