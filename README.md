@@ -1,95 +1,88 @@
-# 문승현 · Moon Seunghyeon
+<h1 align="center">문승현 · Seunghyeon Moon</h1>
+<p align="center"><b>Java · Spring Boot 중심의 웹 개발자</b></p>
 
-안녕하세요. **컴퓨터공학을 전공하고 Java와 Spring Boot를 중심으로 웹 개발을 해온 문승현입니다.**  
-팀 프로젝트에서는 역할을 나눠 하나의 서비스를 만들었고, 개인 프로젝트에서는 필요한 기능을 직접 정하고 구현했습니다. 이곳에는 그 과정에서 제가 맡은 일과 구현하면서 내린 결정을 코드와 함께 정리했습니다.
-
-![Java](https://img.shields.io/badge/Java-B74629?style=flat-square)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-386C24?style=flat-square&logo=springboot&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=28231A)
-![React](https://img.shields.io/badge/React-B5E9F8?style=flat-square&logo=react&logoColor=184358)
-![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)
-
-[📌 프로젝트 요약](#프로젝트-한눈에) · [🏕️ 팀 프로젝트](#팀-프로젝트) · [🧩 개인 프로젝트](#개인-프로젝트) · [🛠️ 기술 스택](#기술-스택)
-
-## 프로젝트 한눈에
-
-| 프로젝트 | 내가 맡은 일 | 바로 보기 |
-| :--- | :--- | :--- |
-| 🏕️ **동네 빌림** · 팀 | 기간별 후기·평점, 찜 목록, 토스페이먼츠 테스트 결제 | [팀 저장소](https://github.com/CBY000724/share-platform) · [내 담당 파트](https://github.com/CBY000724/share-platform/blob/feature/review-new/README.md#담당-기능) · [작업 브랜치](https://github.com/CBY000724/share-platform/tree/feature/review-new) |
-| 🧰 **A/S 접수 관리** · 개인 | 접수 등록·조회, 사진 첨부, 처리 상태 변경·집계 | [개인 저장소](https://github.com/kbh31506-cmd/moonProject1) · [구현 상세](#개인-프로젝트) |
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@ebfd4a8552d06a4118864bac9fc82f2f175203d8/portfolio.pdf"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/go-pdf.svg" alt="포트폴리오 PDF" height="32"></a> &nbsp;<a href="#projects"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/go-projects.svg" alt="프로젝트" height="32"></a> &nbsp;<a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/README.md#프로젝트-자료"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/go-test.svg" alt="실행 화면" height="32"></a> &nbsp;<a href="#문제-해결-기록"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/go-notes.svg" alt="개발 노트" height="32"></a></p>
 
 ---
 
-## 팀 프로젝트
+## About Me
 
-### 🏕️ 동네 빌림
+- **Java · Spring Boot**를 중심으로 사용자 요청부터 데이터베이스 처리, 화면 반영까지 연결합니다.
+- 후기 작성 조건, 결제 승인, 조회 순서와 같은 예외 상황을 고려하며 문제의 원인을 찾습니다.
+- Django 기반 개인 웹 프로젝트와 Python 기반 영상 처리 졸업작품을 개발한 경험이 있습니다.
 
-| 구분 | 내용 |
-| :--- | :--- |
-| **프로젝트** | 캠핑용품·공구처럼 가끔 필요한 물건을 이웃에게 빌리는 4인 팀 웹 서비스 |
-| **이용 흐름** | 물품 검색 → 대여 신청·승인 → 결제 → 반납 → 후기 작성 |
-| **서버·데이터** | Java · Spring Boot · Spring Data JPA · H2(개발·테스트) |
-| **화면·외부 연동** | Thymeleaf · JavaScript · 토스페이먼츠 테스트 API |
-| **바로 보기** | [팀 전체 코드](https://github.com/CBY000724/share-platform) · [내 담당 파트](https://github.com/CBY000724/share-platform/blob/feature/review-new/README.md#담당-기능) · [작업 브랜치](https://github.com/CBY000724/share-platform/tree/feature/review-new) |
+## Tech Stack
 
-**👤 내가 맡은 기능**
+<table>
+<tr><td align="center" width="132"><b>Backend</b></td><td width="426"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-java.svg" alt="Java" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-spring.svg" alt="Spring Boot" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-python.svg" alt="Python" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-django.svg" alt="Django" height="25"></td></tr>
+<tr><td align="center" width="132"><b>Frontend</b></td><td width="426"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-javascript.svg" alt="JavaScript" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-react.svg" alt="React" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-thymeleaf.svg" alt="Thymeleaf" height="25"></td></tr>
+<tr><td align="center" width="132"><b>Mobile</b></td><td width="426"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-flutter.svg" alt="Flutter" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-dart.svg" alt="Dart" height="25"></td></tr>
+<tr><td align="center" width="132"><b>Data &amp; Tools</b></td><td width="426"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-mysql.svg" alt="MySQL" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-hibernate.svg" alt="Hibernate" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-git.svg" alt="Git" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-github.svg" alt="GitHub" height="25"></td></tr>
+<tr><td align="center" width="132"><b>Vision</b></td><td width="426"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-cplusplus.svg" alt="C++" height="25"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-opencv.svg" alt="OpenCV" height="25"></td></tr>
+</table>
+<h2 align="center">Projects</h2>
+<p align="center"><sub>실제 로컬 실행 화면을 사용했으며, ShiftMate는 별도 학습용 프로토타입입니다. 졸업작품 그림은 처리 흐름 설명도입니다.</sub></p>
+<table align="center">
+<tr>
+<td align="center" valign="top" width="50%">
+<p align="center"><b><a href="https://github.com/kbh31506-cmd/ShiftMate">ShiftMate</a></b><br><sub>4차 팀 프로젝트 · 웹 · 앱 · 진행 중</sub></p>
+<p align="center"><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/shiftmate/docs/demo/README.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/ebfd4a8552d06a4118864bac9fc82f2f175203d8/projects/shiftmate/docs/demo/cover.jpg" alt="매장 근무 관리 프로토타입 화면" width="96%"></a></p>
+<p align="center"><b>매장 근무 관리</b><br><sub>GPS·QR 출퇴근 및 정정 승인<br>교대 업무 체크리스트와 인수인계</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-spring.svg" alt="Spring Boot" height="23"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-flutter.svg" alt="Flutter" height="23"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-dart.svg" alt="Dart" height="23"></p>
+<p align="center"><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/shiftmate/docs/demo/README.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/go-test.svg" alt="실행 화면" height="26"></a> <a href="https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@ebfd4a8552d06a4118864bac9fc82f2f175203d8/projects/shiftmate/docs/portfolio/portfolio.pdf"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/go-portfolio.svg" alt="포트폴리오 PDF" height="26"></a> <a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/shiftmate/NOTES.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/go-notes.svg" alt="개발 노트" height="26"></a></p>
+</td>
+<td align="center" valign="top" width="50%">
+<p align="center"><b><a href="https://github.com/CBY000724/share-platform">동네 빌림</a></b><br><sub>2차 팀 프로젝트 · 웹</sub></p>
+<p align="center"><a href="https://github.com/CBY000724/share-platform"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/ebfd4a8552d06a4118864bac9fc82f2f175203d8/projects/rental/docs/demo/cover.jpg" alt="찜 목록 실제 화면" width="96%"></a></p>
+<p align="center"><b>이웃 간 물품 대여</b><br><sub>대여 건별 후기 작성 · 기간별 평점 조회<br>토스페이먼츠 테스트 결제 승인</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-java.svg" alt="Java" height="23"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-spring.svg" alt="Spring Boot" height="23"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-thymeleaf.svg" alt="Thymeleaf" height="23"></p>
+<p align="center"><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/rental/docs/demo/README.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/go-test.svg" alt="실행 화면" height="26"></a> <a href="https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@ebfd4a8552d06a4118864bac9fc82f2f175203d8/projects/rental/docs/portfolio/portfolio.pdf"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/go-portfolio.svg" alt="포트폴리오 PDF" height="26"></a> <a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/rental/NOTES.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/go-notes.svg" alt="개발 노트" height="26"></a></p>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
+<p align="center"><b><a href="https://github.com/kbh31506-cmd/moonProject1">A/S 접수 관리</a></b><br><sub>개인 프로젝트 · 웹</sub></p>
+<p align="center"><a href="https://github.com/kbh31506-cmd/moonProject1"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/ebfd4a8552d06a4118864bac9fc82f2f175203d8/projects/service/docs/demo/cover.jpg" alt="A/S 실제 로컬 실행 화면" width="96%"></a></p>
+<p align="center"><b>수리 이력 관리</b><br><sub>접수 등록 및 첨부 이미지 관리<br>처리 상태 변경과 현황 집계</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-python.svg" alt="Python" height="23"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-django.svg" alt="Django" height="23"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-mysql.svg" alt="MySQL" height="23"></p>
+<p align="center"><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/service/docs/demo/README.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/go-test.svg" alt="실행 화면" height="26"></a> <a href="https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@ebfd4a8552d06a4118864bac9fc82f2f175203d8/projects/service/docs/portfolio/portfolio.pdf"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/go-portfolio.svg" alt="포트폴리오 PDF" height="26"></a> <a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/service/NOTES.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/go-notes.svg" alt="개발 노트" height="26"></a></p>
+</td>
+<td align="center" valign="top" width="50%">
+<p align="center"><b><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/README.md">매장 방문자 집계</a></b><br><sub>졸업작품 · 컴퓨터 비전</sub></p>
+<p align="center"><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/docs/demo/README.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/ebfd4a8552d06a4118864bac9fc82f2f175203d8/projects/vision/docs/demo/cover.jpg" alt="매장 방문자 집계 처리 흐름 설명도" width="96%"></a></p>
+<p align="center"><b>실시간 웹카메라 영상 기반 집계</b><br><sub>YOLOv4 사람 탐지 및 IoU 기반 추적<br>방문자 수와 체류시간 집계</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-python.svg" alt="Python" height="23"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-opencv.svg" alt="OpenCV" height="23"></p>
+<p align="center"><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/docs/demo/README.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/go-flow.svg" alt="처리 흐름" height="26"></a> <a href="https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@ebfd4a8552d06a4118864bac9fc82f2f175203d8/projects/vision/docs/portfolio/portfolio.pdf"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/go-portfolio.svg" alt="포트폴리오 PDF" height="26"></a> <a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/NOTES.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/go-notes.svg" alt="개발 노트" height="26"></a></p>
+</td>
+</tr>
+</table>
+<h2 align="center">문제 해결 기록</h2>
+<details><summary><b>ShiftMate</b>　·　자정을 넘긴 근무시간 계산 (설계 사례)</summary>
+<p>월요일 22시 출근과 화요일 02시 퇴근처럼 자정을 넘기는 근무시간을 정확히 산정하도록 날짜를 포함한 시각 차이에서 휴게시간을 빼는 방식으로 설계했습니다.</p>
+<p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/shiftmate/NOTES.md">개발 노트 보기 →</a></p>
+</details>
+<details><summary><b>동네 빌림</b>　·　조회 응답이 뒤늦게 도착할 때</summary>
+<p>최근 30일을 누른 직후 최근 6개월을 선택했습니다. 마지막 요청의 결과만 평점과 후기 수에 함께 반영합니다.</p>
+<p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/rental/NOTES.md">개발 노트 보기 →</a></p>
+</details>
+<details><summary><b>A/S 접수 관리</b>　·　수리 상태를 바꿀 때 사진 유지</summary>
+<p>처리 상태만 변경하는 경우 기존 첨부 파일의 경로를 유지하고, 새 사진을 첨부할 때만 경로를 교체합니다.</p>
+<p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/service/NOTES.md">개발 노트 보기 →</a></p>
+</details>
+<details><summary><b>졸업작품</b>　·　영상에서 동일한 방문자를 구분하는 방법</summary>
+<p>이전 프레임의 탐지 영역과 현재 탐지 영역을 IoU로 비교해 방문자를 추적하는 방식을 구현했습니다.</p>
+<p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/README.md">프로젝트 상세 보기 →</a></p>
+</details>
 
-[후기 작성](https://github.com/CBY000724/share-platform/blob/feature/review-new/project/src/main/java/com/example/project/review/service/ReviewService.java) · [기간별 평점](https://github.com/CBY000724/share-platform/blob/feature/review-new/project/src/main/resources/static/js/review/review-summary.js) · [테스트 결제](https://github.com/CBY000724/share-platform/blob/feature/review-new/project/src/main/java/com/example/project/payment/service/RentalPaymentService.java) · [찜 목록 PR #130](https://github.com/CBY000724/share-platform/pull/130)
+## Additional Work
 
-| 기능 | 구현 내용 | 코드 |
-| :--- | :--- | :--- |
-| **기간별 후기·평점** | 실제 반납일 기준으로 전체·최근 30일·최근 6개월의 평균 별점과 후기 수를 조회 | [PR #144](https://github.com/CBY000724/share-platform/pull/144) |
-| **테스트 결제 연동** | 서버에서 주문번호와 금액을 확인한 뒤 토스페이먼츠 승인 API 호출 | [결제 커밋](https://github.com/CBY000724/share-platform/commit/2cedd10691e97a613911fcdbfed301684208cb06) |
-| **찜 목록** | 회원별 목록에 카테고리 필터 적용, 본인 물품은 찜하지 못하도록 처리 | [PR #130](https://github.com/CBY000724/share-platform/pull/130) |
+- [4stepProject](https://github.com/kbh31506-cmd/4stepProject) · Spring Boot, MyBatis, H2 기반 영화 목록 웹 실습. GitHub Actions에서 테스트와 실행 JAR 빌드까지 구성했습니다.
+- [전체 저장소 보기 →](https://github.com/kbh31506-cmd?tab=repositories)
 
-> 결제는 테스트 환경에서 연동했으며 실제 카드 청구는 하지 않았습니다.
+## Currently
 
-#### 🔎 트러블슈팅
+- ShiftMate 팀 프로젝트 진행 및 출퇴근·근태, 업무 인수인계 기능 준비
+- 기존 프로젝트의 실행 자료와 문제 해결 과정 정리
 
-- **🟦 기간 버튼과 평점이 어긋나는 문제:** ‘최근 30일’ 응답이 뒤늦게 와도 ‘최근 6개월’ 평점을 덮어쓰지 않도록, 마지막 요청의 결과만 화면에 반영했습니다.
-- **🟩 완료된 결제를 다시 요청하는 문제:** 다른 탭에 결제 버튼이 남아 있어도 서버에서 최신 주문 상태를 확인합니다. 같은 승인 요청이 다시 들어오면 결제사에 재요청하지 않고 저장된 결과를 반환합니다.
-
-[↑ Overview 상단](https://github.com/kbh31506-cmd) · [📌 프로젝트 요약](#프로젝트-한눈에)
-
----
-
-## 개인 프로젝트
-
-### 🧰 A/S 접수 관리
-
-고장 내용과 사진을 등록하고, 접수 목록에서 진행 상태와 처리 내역을 확인하는 개인 웹 프로젝트입니다.
-
-**Python · Django · MySQL**  
-[저장소](https://github.com/kbh31506-cmd/moonProject1) · [로컬 실행 방법](https://github.com/kbh31506-cmd/moonProject1#로컬에서-실행) · [테이블 정의](https://github.com/kbh31506-cmd/moonProject1/blob/main/sql/schema.sql)
-
-| 주요 기능 | 구현 내용 |
-| :--- | :--- |
-| **신규 접수** | 제품 분류, 고장 증상, 첨부 사진을 등록합니다. 사진은 파일로 저장하고, MySQL에는 파일 경로를 기록합니다. |
-| **목록·상세 조회** | 접수 목록에서 건을 선택해 고장 내용, 첨부 사진과 현재 상태를 확인합니다. |
-| **상태 변경·현황 집계** | 접수 건의 처리 상태를 수정하고, 현황 화면에서 전체·처리 중·처리 완료 건수를 확인합니다. |
-
-#### 🔎 트러블슈팅
-
-- **상태만 바꿔도 기존 사진이 남도록:** 새 사진을 첨부하지 않으면 DB에 저장된 기존 경로를 유지하고, 새 파일이 들어올 때만 경로를 바꿉니다. [수정 코드](https://github.com/kbh31506-cmd/moonProject1/blob/main/moon/views.py#L75-L107)
-- **상태값에 공백이 섞여도 일관되게 집계:** 현황 화면에서 DB의 상태값을 읽을 때 앞뒤 공백을 제거한 뒤 처리 중과 처리 완료 건수를 셉니다. [집계 코드](https://github.com/kbh31506-cmd/moonProject1/blob/main/moon/views.py#L120-L149)
-
----
-
-## 기술 스택
-
-### 프로젝트에서 사용
-
-| 분야 | 기술 |
-| :--- | :--- |
-| **언어 · 웹** | ![Java](https://img.shields.io/badge/Java-B74629?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=28231A) ![HTML5](https://img.shields.io/badge/HTML5-BA411B?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-2858AD?style=flat-square&logo=css&logoColor=white) |
-| **프레임워크 · 화면 템플릿** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-386C24?style=flat-square&logo=springboot&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-256A4B?style=flat-square&logo=spring&logoColor=white) ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-175E4B?style=flat-square&logo=thymeleaf&logoColor=white) ![Django](https://img.shields.io/badge/Django-185540?style=flat-square&logo=django&logoColor=white) |
-| **데이터베이스** | ![H2](https://img.shields.io/badge/H2-335C94?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-266481?style=flat-square&logo=mysql&logoColor=white) |
-| **버전 관리 · 협업** | ![Git](https://img.shields.io/badge/Git-B63D22?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-354052?style=flat-square&logo=github&logoColor=white) |
-
-H2는 ‘동네 빌림’의 개발·테스트 환경에서, MySQL은 개인 A/S 프로젝트에서 사용했습니다.
-
-### 교육 과정에서 실습
-
-![Oracle](https://img.shields.io/badge/Oracle-AB302D?style=flat-square) ![React](https://img.shields.io/badge/React-B5E9F8?style=flat-square&logo=react&logoColor=28231A) ![Node.js](https://img.shields.io/badge/Node.js-397A3E?style=flat-square&logo=nodedotjs&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-F6C653?style=flat-square&logo=linux&logoColor=28231A) ![AWS](https://img.shields.io/badge/AWS-C77816?style=flat-square) ![Flutter](https://img.shields.io/badge/Flutter-166E9C?style=flat-square&logo=flutter&logoColor=white)
-
-[↑ Overview 상단](https://github.com/kbh31506-cmd) · [📌 프로젝트 요약](#프로젝트-한눈에)
+<hr>
+<p align="center"><sub><a href="https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@ebfd4a8552d06a4118864bac9fc82f2f175203d8/portfolio.pdf">포트폴리오 PDF</a>　 ·　 <a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/README.md#프로젝트-자료">실행 화면</a>　 ·　 <a href="#문제-해결-기록">개발 노트</a></sub></p>
