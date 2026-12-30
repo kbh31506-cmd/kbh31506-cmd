@@ -15,3 +15,7 @@
 DB에서 읽은 상태값의 앞뒤 공백을 제거한 뒤 집계하여 '처리중'과 '처리중 '을 같은 상태로 처리합니다.
 
 [관련 구현](https://github.com/kbh31506-cmd/moonProject1/blob/main/moon/views.py) · [실행 안내](https://github.com/kbh31506-cmd/moonProject1/blob/main/README.md)
+
+## 2026.12.30 격리 재검증
+
+Django 5.2.20에서 원본 MySQL 연결에 실패하여 별도 SQLite 호환 스키마와 테스트 접수 데이터로 실행했습니다. 상태만 수정한 뒤 사진 경로와 파일의 SHA-256 해시가 변경되지 않았음을 확인했습니다. 동일 상태값의 뒤 공백도 집계 시 정상 분류됐습니다. MySQL 자체를 재검증한 것은 아닙니다. [실제 시연](docs/demo/README.md#상태-변경-후-기존-첨부-이미지-유지)
