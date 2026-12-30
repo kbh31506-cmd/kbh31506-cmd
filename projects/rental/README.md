@@ -29,6 +29,8 @@
 
 [MP4 (약 7초)](docs/demo/runtime-20261230/review-period.mp4) · H2 테스트 데이터 사용
 
+![최근 6개월 실제 후기 목록](docs/demo/runtime-20261230/rental_review_list_six_months_test.png)
+
 ### 후기 작성·수정·삭제
 
 반납이 완료된 본인 대여 건의 후기를 등록하고 수정·삭제했습니다. 동일 대여 건에서 중복 요청은 기존 후기 ID를 반환했고, 타인의 후기 작성·수정 요청은 403으로 거절했습니다.
@@ -36,6 +38,10 @@
 ![후기 작성 수정 삭제 실제 시연](docs/demo/runtime-20261230/review-crud.gif)
 
 [MP4](docs/demo/runtime-20261230/review-crud.mp4) · 테스트 데이터 사용
+
+| 등록 직후 | 수정 직후 |
+| --- | --- |
+| ![등록된 후기](docs/demo/runtime-20261230/rental_review_created_test.png) | ![수정된 후기](docs/demo/runtime-20261230/rental_review_edited_test.png) |
 
 ### 찜 등록과 해제
 
@@ -52,6 +58,8 @@ H2 시연 모드에서 소유자 승인 이후 결제 대기 화면을 확인하
 ![로컬 시연 결제 상태 변경](docs/demo/runtime-20261230/payment-local.gif)
 
 [MP4](docs/demo/runtime-20261230/payment-local.mp4) · 테스트 데이터 사용, 로컬 API 시연
+
+![소유자 승인 후 결제 대기 실제 화면](docs/demo/runtime-20261230/rental_payment_wait_test.png)
 
 ## 기술
 
@@ -75,3 +83,27 @@ Java / Spring MVC / Thymeleaf / Spring Data JPA / Hibernate / H2(개발·테스�
 
 결제 화면은 H2 테스트 환경의 시연으로 외부 PG 승인 API를 호출하거나 실제 금액을 청구하지 않았습니다. 실제 연동용 승인 흐름은 별도 코드로 확인할 수 있습니다. 팀 전체 기능과 개인 담당 기능을 구분해 기록했습니다.
 
+## 서비스 구조와 내가 맡은 경계
+
+![서비스 흐름·개인 구현 범위 설명도](docs/portfolio/diagrams/service-flow.png)
+
+발표자료의 팀 역할 정의 및 PR을 기준으로 개인 담당을 구분했습니다. 회원 인증과 물품 등록, 대여 승인·반납 처리는 팀 공통 흐름이며, 제가 맡은 후기·찜·결제 기능은 각각의 상태와 연결됩니다. 화면에서 버튼을 감추는 것만으로는 권한이나 중복 요청을 막을 수 없기 때문에 서비스 계층과 DB 제약을 같이 적용했습니다.
+
+## 코드와 데이터의 연결
+
+![후기 작성 및 반환일 기반 조회 설명도](docs/portfolio/diagrams/review-data.png)
+
+- 작성: 사용자와 대여자의 ID를 비교하고 반납 완료 여부 및 평점 1~5, 내용 조건을 검사합니다. 동일 대여에서 기존 후기가 있으면 그 ID를 반환하고, DB의 rental_id UNIQUE도 적용했습니다.
+- 조회: 전체 선택은 cutoff를 null로 전달하고 최근 30일, 6개월은 실제 returnedAt을 조건으로 집계합니다. 요약 JSON과 목록 HTML 조각은 각각 처리합니다.
+- 찜: 회원·물품 조합의 복합 UNIQUE 및 소유자 확인을 사용합니다.
+- 결제: 서버 확정 금액과 현재 대여 상태를 기준으로 검증합니다. 이번 실제 시연에서는 운영 외부 PG를 호출하지 않았습니다.
+
+![요청 순서 역전 방어 설명도](docs/portfolio/diagrams/review-race.png)
+
+![결제 상태 검증 설명도](docs/portfolio/diagrams/payment-state.png)
+
+## 검증 및 향후 보완
+
+2026.12.30 독립 H2 환경에서 실제 서버와 브라우저를 실행했습니다. 후기 기간 조회, 지연 응답, 작성·수정·삭제, 찜, 로컬 결제는 실행 화면으로 확인했습니다. 전체 원본 테스트 80개 중 54개 통과, 26개 실패였으며 별도 결제 테스트 6/6이 통과했습니다. 외부 PG 및 운영 DB 검증 결과는 포함하지 않았습니다. 기존 시드 및 기대값 불일치 조사, 후기 건수가 적을 때의 해석 안내 개선이 남아 있습니다.
+
+[새 PDF 사례집](docs/portfolio/portfolio.pdf) · [실행 화면 전체](docs/demo/README.md) · [설계 판단과 근거](NOTES.md)

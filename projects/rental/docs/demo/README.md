@@ -57,3 +57,41 @@
 [프로젝트 상세](../../README.md) · [후기 PR](https://github.com/CBY000724/share-platform/pull/144)
 
 원본 테스트 전체 결과: 80개 중 54개 통과·26개 실패 (클라우드 Mockito 실행 설정 조정 후). 결제 관련 독립 테스트는 6/6 통과했습니다. 테스트 코드와 팀 소스는 수정하지 않았습니다.
+
+## 실행 환경과 판정 기준
+
+| 시연 | 검증 동작 | 판정 |
+|---|---|---|
+| 기간 조회 | 전체 7건/4.7점, 30일 0건, 6개월 4건/4.8점 | 해당 테스트 데이터의 API/DOM 일치 |
+| 응답 역전 | 실제 HTTP 응답 1.4초 지연, JSON·HTML 각각 검증 | 마지막 6개월 선택 유지 |
+| 후기 CRUD | 등록·동일 요청·수정·삭제, 타인 403 | 핵심 기능 확인 |
+| 찜 | 등록 후 목록 확인·해제, 본인 물품 403 | 핵심 기능 확인 |
+| 로컬 결제 | 6,000원 확정, 금액 위조 409, 완료 302 | 상태 변경 확인; 외부 결제 아님 |
+
+아래 도식은 실행 화면이 아니라 위의 코드 동작을 설명한 시각화입니다.
+
+![지연 응답 검증 설명도](../portfolio/diagrams/review-race.png)
+
+![결제 검증 흐름도](../portfolio/diagrams/payment-state.png)
+
+[포트폴리오 PDF](../portfolio/portfolio.pdf) · [설계 메모](../../NOTES.md)
+
+## 단계별 실제 화면
+
+기존 2026.12.30 실제 격리 실행 당시 촬영한 테스트 데이터 화면입니다.
+
+### 등록된 후기
+
+![등록된 후기](runtime-20261230/rental_review_created_test.png)
+
+### 수정 후 후기
+
+![수정 후 후기](runtime-20261230/rental_review_edited_test.png)
+
+### 6개월 후기 목록
+
+![6개월 후기 목록](runtime-20261230/rental_review_list_six_months_test.png)
+
+### 결제 대기 화면
+
+![결제 대기 화면](runtime-20261230/rental_payment_wait_test.png)

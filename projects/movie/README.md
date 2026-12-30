@@ -38,3 +38,27 @@
 ## 확인한 개선점
 
 새 세션에서 포스터 URL에 세션 문자열이 붙어 깨지는 경우, 미첨부 포스터를 수정하면 기본 이미지 대신 빈 경로가 저장되는 경우를 발견했습니다. 포스터 교체 후 이전 파일 URL은 500을 반환했습니다. 이 문제들은 이번 작업에서 수정하지 않았습니다. 삭제 요청과 파일 검증, 권한 처리 개선도 남아 있습니다. 실제 운영 배포를 확인한 것은 아닙니다.
+
+## 구현 구조와 데이터 흐름
+
+![원본 MVC 흐름](docs/visuals/mvc-flow.png)
+
+Controller가 `GET /?pageNum=2`를 받고 Service에 위임합니다. Service는 페이지 번호가 없으면 1로 설정하고 `(pageNum - 1) * listCnt`로 OFFSET을 계산합니다. MyBatis Mapper는 `m_code DESC` 순으로 LIMIT/OFFSET 조회하며 목록과 PagingUtil 결과를 모델로 전달합니다. 세션에는 사용자 페이지 번호가 기록됩니다. 이 구조는 데이터베이스가 필요한 범위만 반환하도록 해 전체 레코드를 브라우저에 보내는 방식과 구분됩니다.
+
+![6건 SQL 페이징 검증 조건](docs/visuals/pagination.png)
+
+실제 6개 테스트 영화의 목록을 페이지당 5건씩 조회하고 2페이지에 1건이 나타나는 것을 확인했습니다. 기능 시연은 [실제 목록 및 페이징](docs/demo/README.md)에서 확인할 수 있습니다.
+
+## 요청과 데이터 처리
+
+| 역할 | 요청/처리 | 구현 근거 |
+|---|---|---|
+| 목록 | GET /, pageNum | MovieService#getMovieList, MovieDao.xml#getMovieList |
+| 신규 등록 | GET writeFrm, POST writeProc | 파일 원본명 검사, 시스템명 저장 후 INSERT |
+| 상세 | GET detail, m_code | MovieService#getMovie |
+| 수정 | GET updateFrm, POST updateProc | 신규 파일이 있는 경우만 fileUpload, UPDATE 이후 기존 파일 삭제 |
+| 삭제 | GET delete, m_code | MovieService#movieDelete (GET 삭제 개선 필요) |
+
+등록 폼에서 DTO와 MultipartFile 목록을 전달합니다. 파일은 서블릿 실제 경로의 upload 디렉터리에 저장되며 원본명과 현재 시각 기반 시스템명을 구분합니다. SQL 저장 대상은 시스템명입니다. 수정 시 신규 파일이 없으면 파일 업로드와 기존 파일 삭제를 수행하지 않습니다. 기존 포스터가 정상 유지되는 사례를 검증했지만 미첨부 상태에서의 빈 경로 문제는 남았습니다.
+
+[개발 노트](NOTES.md) · [개별 PDF](docs/portfolio/portfolio.pdf) · [최신 CI 검증](https://github.com/kbh31506-cmd/4stepProject/actions/runs/52720336590)

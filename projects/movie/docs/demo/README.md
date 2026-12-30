@@ -23,3 +23,15 @@
 기존 CI의 JAR도 구동했으며, 신규 클라우드 빌드 및 원본 JUnit 2개 통과를 확인했습니다. 포스터 URL 및 누락 경로 관련 기존 결함은 [프로젝트 상세](../../README.md#확인한-개선점)에 별도 기록했습니다.
 
 [프로젝트 상세](../../README.md) · [원본 코드](https://github.com/kbh31506-cmd/4stepProject)
+
+## 실제 검증 화면별 설명
+
+| 실제 파일 | 검증 내용 |
+|---|---|
+| [01-list.png](runtime-20261230/01-list.png) | 목록 화면에 영화 카드와 테스트 포스터 표시 |
+| [03-detail.png](runtime-20261230/03-detail.png) | 신규 등록 데이터 상세 조회 |
+| [05-updated.png](runtime-20261230/05-updated.png) | 영화 정보 변경 뒤 기존 포스터 유지 |
+| [06-page2.png](runtime-20261230/06-page2.png) | 전체 6건 중 두 번째 페이지의 1건 |
+| [07-mobile.png](runtime-20261230/07-mobile.png) | 390px 모바일 화면 목록 표시 |
+
+[페이징 원리와 개발 노트](../../NOTES.md) · [개별 PDF](../portfolio/portfolio.pdf)

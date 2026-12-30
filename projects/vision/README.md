@@ -2,45 +2,57 @@
 
 **실시간 웹카메라 영상을 활용한 매장 방문자 수 집계 및 출력 시스템**
 
-영상에서 사람을 탐지하고 연속 프레임의 경계 상자를 비교해 객체 ID를 이어가는 시스템입니다. 탐지 인원과 체류시간을 통계 창에 표시합니다.
+영상에서 사람을 탐지한 뒤 프레임 사이의 위치 정보를 비교해 객체별 기록을 유지하고, 인원수와 체류시간을 통계 창에 출력하는 프로젝트입니다. 사람 탐지는 사전학습 YOLOv4, 추적과 통계는 Python 코드로 구현했습니다.
 
-[원본 소스 저장소](https://github.com/kbh31506-cmd/Graduation_Project) · [실제 실행 화면](docs/demo/README.md) · [포트폴리오 PDF](docs/portfolio/portfolio.pdf) · [개발 노트](NOTES.md)
+[원본 소스](https://github.com/kbh31506-cmd/Graduation_Project) · [실제 실행 화면](docs/demo/README.md) · [포트폴리오 PDF](docs/portfolio/portfolio.pdf) · [개발 노트](NOTES.md)
 
-![YOLOv4 실제 탐지 출력 (인물 식별 영역 가림)](docs/demo/cover.jpg)
+![보존 영상 500번째 프레임 실제 출력 — 전체 영상 모자이크](docs/demo/runtime-20261230/frame-0500.jpg)
 
-![동일 프레임의 실제 통계창](docs/demo/statistics.png)
+## 실행 검증
 
-## 사람 탐지와 통계 출력 시연
+![원본 후보 노트북 전체 영상 재실행 결과](docs/portfolio/diagrams/verification.png)
 
-보존 영상과 원본 후보 노트북을 다시 실행한 화면입니다. 원본 영상 전체를 모자이크했고 탐지 라벨과 통계 출력은 실제 결과입니다.
+2026.12.30 Python 3.12 및 OpenCV 4.10.0.84 CPU 환경에서 2024.11.14 저장 원본 후보 Untitled43.ipynb를 보존 MP4 영상으로 재실행했습니다. 영상 길이 23.86초(50 fps), 1,193프레임 전부 처리, CPU 처리 약 398초였습니다. 영상의 실제 시간과 처리 경과 시간을 구분하며 실제 웹캠과 실시간 성능, 고유 방문자 집계 정확도를 검증한 것은 아닙니다.
 
-![원본 노트북 실제 실행](docs/demo/runtime-20261230/detection.gif)
+![실제 탐지 및 통계 출력 GIF](docs/demo/runtime-20261230/detection.gif)
 
-[MP4 실제 출력 발췌 (약 14초)](docs/demo/runtime-20261230/detection.mp4) · 클라우드 CPU 처리 시간과 실제 영상 속 체류시간은 구분합니다.
+[실제 MP4 발췌(약 14초)](docs/demo/runtime-20261230/detection.mp4) · 입력 영상 모든 픽셀에 모자이크 처리, 경계 상자·시간·통계는 실제 출력.
 
-## 구현 환경
+## 기술 스택과 구조
 
-Python / Jupyter Notebook / YOLOv4 / OpenCV / IoU / Pillow
+Python · Jupyter Notebook · OpenCV DNN · YOLOv4 · NumPy · Pillow
 
-## 구현 흐름
+![원본 코드 기준 영상 처리 순서](docs/portfolio/diagrams/pipeline.png)
 
-1. 영상 프레임 입력 (원본 후보는 저장된 MP4 파일 사용)
-2. YOLOv4의 사람 탐지 결과에서 경계 상자 추출 및 NMS 적용
-3. 이전·현재 프레임 경계 영역의 IoU 비교
-4. 대응한 객체 ID와 시작 시각을 유지해 체류시간 계산
-5. 통계 수치를 화면에 출력
+| 단계 | 구현 |
+| --- | --- |
+| 영상 입력 | VideoCapture로 저장 MP4 파일 읽기, blobFromImage 크기 224×224 |
+| 탐지 | DNN forward 후 person, confidence > 0.45 |
+| 중복 상자 제거 | NMSBoxes의 score threshold 0.5, NMS threshold 0.4 |
+| 기록 연결 | 기존 경계 상자와 IoU 비교, 0.25를 초과하는 최댓값으로 ID 연결 |
+| 시간·상태 | 최초 tick 보존, lost_count 관리, 경과시간 계산 |
+| 표시 | OpenCV 상자·시간·라벨, Pillow 한글 통계 창 |
 
-## 검증 범위
+## 핵심 구현: 객체 기록 연결
 
-졸업논문·전시 자료와 Python/Jupyter 원본 후보를 대조한 기록이 있습니다. 2026-12-30 클라우드에서 Untitled43.ipynb 원본 후보와 보존된 MP4 영상을 사용해 OpenCV 4.10 CPU로 연속 5개 프레임의 사람 탐지와 Pillow 통계창 출력을 확인했습니다. 입력 경로와 GUI 출력 캡처 방식만 클라우드 환경에 맞췄으며 탐지·IoU·통계 로직은 변경하지 않았습니다. 5번째 프레임의 통계창은 현재 객체 기록 10개를 표시했습니다. 이는 고유 방문자 누적 수 또는 정확도 측정값이 아닙니다. 전시 당일 코드와 정확한 일치 여부, 현재 카메라 환경, 장시간 추적과 5분 통계의 정확성은 확인되지 않았습니다. 초기 C++ 얼굴·눈·전신 탐지 실습은 이 졸업작품의 Python 구현과 구분합니다.
+사람이 다음 프레임에서도 나타났을 때 동일한 객체 기록을 이어 갈 수 있도록 이전 상자와 현재 상자의 교집합/합집합 비율을 계산했습니다. 대응하지 않으면 새 ID를 생성합니다. 얼굴 인식이나 개인 식별 기술이 아닙니다.
 
-원본 후보 소스와 실행 준비 자료는 별도 저장소에 정리했습니다. 위 이미지는 새로 실행한 원본 후보의 실제 출력이며, 입력 영상 원본은 공개하지 않았습니다.
+![IoU 계산 개념도, 실제 프레임이 아닌 코드 도식](docs/portfolio/diagrams/iou.png)
 
+실제 구현 코드와 한계는 [개발 노트](NOTES.md)에 정리했습니다.
 
-## 전체 영상 재실행 결과
+## 실제 통계 출력
 
-2026.12.30 클라우드에서 OpenCV 4.10 CPU로 보존 영상의 연속 1,193개 프레임(입력 23.86초) 전부를 원본 후보 Untitled43.ipynb로 재실행했습니다. 영상 입력·사람 탐지·IoU 기록 연결·통계창 출력을 확인했습니다. 입력 경로와 GUI 캡처만 조정했으며 코드 알고리즘은 변경하지 않았습니다. 처리에는 약 398초가 걸렸으며 실시간 처리 성능을 의미하지 않습니다. 실제 영상 체류시간, 최근 5분 통계 및 고유 방문자 집계 정확도는 별도 검증이 필요합니다.
+![초기 5프레임 실행의 탐지 출력, 식별 영역 가림](docs/demo/cover.jpg)
 
-## 통계 해석 시 주의
+![같은 검증에서 5번째 프레임의 실제 통계창](docs/demo/statistics.png)
 
-객체 수는 잠시 화면을 벗어난 객체 기록까지 포함할 수 있습니다. IoU 기반 ID 연결은 얼굴 인식 또는 정확한 고유 방문자 식별이 아니며, 가려짐이나 교차 시 오연결 가능성이 있습니다. 원본 시간 계산에서는 CPU 처리 경과 시간과 영상 속 시간이 다를 수 있고, 5분 통계 정확도는 검증하지 않았습니다.
+당시 통계창의 10은 객체 기록 수입니다. 잠시 탐지되지 않아도 보관되는 객체가 있으므로 현재 표시 상자 수나 고유 방문객 누적 수와 일치한다고 볼 수 없습니다. 전체 영상 검증에서도 677개 프레임에서 보관 기록 수와 표시 상자 수가 달랐습니다.
+
+## 소스와 재현 범위
+
+- [Untitled43.ipynb](https://github.com/kbh31506-cmd/Graduation_Project/blob/main/notebooks/Untitled43.ipynb): 원본 후보
+- [실행 방법](https://github.com/kbh31506-cmd/Graduation_Project/blob/main/docs/RUN_GUIDE.md): Windows 경로, Python 패키지, 사전학습 모델, 본인이 사용할 권한이 있는 영상 필요
+- [Releases](https://github.com/kbh31506-cmd/Graduation_Project/releases): 실행 준비 패키지
+
+원본과 검증본의 알고리즘은 동일하며 입력 경로와 GUI 출력 캡처만 검증 환경에 맞췄습니다. 전시 당일 실제 코드와 일치 여부, 새 Windows PC, 웹캠, 장시간 추적 정확도는 확인하지 않았습니다. C++ 초기 얼굴·전신 탐지 실험은 Python 졸업작품과 별개입니다.

@@ -46,3 +46,30 @@
 develop 원본을 Java 25, Spring Boot 4.1.2, Gradle 9.8.2로 빌드하여 H2 메모리 테스트 환경에서 실행했습니다. 후기 기간별 수치, 후기 작성·수정·삭제 및 중복 요청, 타인 요청 차단, 찜 등록·해제 및 본인 물품 차단, 로컬 결제 완료와 금액 위조 거절을 확인했습니다. 테스트 브라우저에서 실제 최근 30일 조회 응답만 지연시킨 후 최근 6개월로 조건을 바꿔도 마지막 선택 결과가 유지됐습니다. 이는 통제된 재현이며 운영 장애 발생 이력이나 성능 개선 수치가 아닙니다. [기능별 시연](docs/demo/README.md)
 
 원본 테스트 80개는 최초 50개가 통과했고, 공식 Mockito 에이전트를 격리 환경에 설정한 재실행에서 54개 통과·26개 실패였습니다. 결제 관련 테스트 6개는 별도 실행에서 모두 통과했습니다. 전체 테스트 성공을 의미하지 않으며, 기존 기대값과 현재 시드·경로 간 불일치 등의 실패는 그대로 남겨뒀습니다.
+
+## 설계 판단 1. 평점과 이용 시점을 일치시키기
+
+![작성과 조회 데이터 흐름 설명도](docs/portfolio/diagrams/review-data.png)
+
+후기는 반납 이후 작성되지만 작성일까지의 간격은 이용자마다 다를 수 있습니다. 따라서 ReviewPeriod에서 전체·30일·6개월 조건을 계산하고, ReviewRepository에서 rental.returnedAt을 기준으로 COUNT와 AVG를 계산합니다. 동일 기간 목록도 그 조건을 사용하므로 화면의 평점과 후기 집합이 일치하도록 구성했습니다.
+
+- [ReviewPeriod.java](https://github.com/CBY000724/share-platform/blob/47bb994518833472413a65fc5598ebfe2b4dd292/project/src/main/java/com/example/project/review/dto/ReviewPeriod.java#L10-L15)
+- [ReviewRepository.java](https://github.com/CBY000724/share-platform/blob/47bb994518833472413a65fc5598ebfe2b4dd292/project/src/main/java/com/example/project/review/repository/ReviewRepository.java#L16-L37)
+
+## 설계 판단 2. 두 응답 경로의 순서 문제
+
+![실제 지연 조건을 바탕으로 만든 순서 도식](docs/portfolio/diagrams/review-race.png)
+
+요약 응답은 JSON이고 상세 후기 목록은 서버 렌더링 HTML입니다. 두 브라우저 처리 코드에 요청 번호를 두고, 이전 요청의 성공·실패가 마지막 선택 결과를 바꾸지 않도록 했습니다. 독립 검증에서는 실제 30일 HTTP 200 응답을 1.4초 지연했으며 JSON과 HTML 각각 6개월 선택이 유지됐습니다. 통제된 동작 검증이지 운영 응답시간 또는 성능 개선 주장으로 해석해서는 안 됩니다.
+
+## 설계 판단 3. 중복 데이터와 권한 경계
+
+[ReviewService](https://github.com/CBY000724/share-platform/blob/47bb994518833472413a65fc5598ebfe2b4dd292/project/src/main/java/com/example/project/review/service/ReviewService.java#L41-L92)는 대여자/현재 사용자, 반납 상태, 입력 조건을 확인합니다. [ReviewEntity](https://github.com/CBY000724/share-platform/blob/47bb994518833472413a65fc5598ebfe2b4dd292/project/src/main/java/com/example/project/review/entity/ReviewEntity.java#L11-L34)의 rental_id UNIQUE로 동시 요청의 중복 저장도 제한합니다. 독립 시연에서는 등록 후 동일 rentalId 요청 시 같은 ID로 이동했고 타인 요청은 403을 반환했습니다. 찜에는 사용자·물품 복합 UNIQUE와 자기 소유 물품 제한을 함께 사용합니다.
+
+## 설계 판단 4. 결제 상태를 화면 버튼이 아닌 서버에서 판단
+
+![결제 흐름 설명도](docs/portfolio/diagrams/payment-state.png)
+
+준비 요청부터 현재 대여 상태와 권한을 검증하고, 서버가 보관한 주문 및 금액을 대조합니다. 승인 요청의 결제 완료 여부를 확인하여 재승인을 방지하며, 불확실한 승인 결과의 조회 경로도 코드에 있습니다. 실제 시연은 H2 로컬 결제에서 6,000원 정상 요청과 위조 요청(409)을 비교했습니다. 외부 API를 호출한 결과나 실결제 성공을 주장하지 않습니다.
+
+[결제 서비스](https://github.com/CBY000724/share-platform/blob/47bb994518833472413a65fc5598ebfe2b4dd292/project/src/main/java/com/example/project/payment/service/RentalPaymentService.java#L50-L159)

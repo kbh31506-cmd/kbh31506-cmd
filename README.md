@@ -1,18 +1,22 @@
-# 문승현 | 프로젝트 포트폴리오 자료
+# 문승현 | 개발 프로젝트 자료
 
-[GitHub 프로필](https://github.com/kbh31506-cmd) · [통합 포트폴리오 PDF](portfolio.pdf)
+[GitHub 프로필](https://github.com/kbh31506-cmd) · [통합 포트폴리오 PDF (16쪽)](portfolio.pdf)
 
-프로젝트의 코드, 공개 가능한 실행 화면, 프로젝트별 PDF와 개발 기록을 확인할 수 있습니다.
+개발 프로젝트별로 실제 구현 내용, 소스와 화면, 문제 해결 및 검증 범위를 확인할 수 있습니다. 통합 PDF는 전반적인 역량을 짧게 파악할 수 있도록 구성했고, 개별 PDF는 프로젝트에 따라 서비스 사례집·업무 기록·기술 연구·웹 실습·기획서 형태로 구분했습니다.
 
 ## 프로젝트 자료
 
-| 프로젝트 | 상태 | 실행 자료 | 포트폴리오 | 개발 노트 |
+| 프로젝트 | 상태 | 실행 화면 / 영상 | 사례집 | 개발 노트 |
 | --- | --- | --- | --- | --- |
-| [ShiftMate](projects/shiftmate/README.md) | 기획 단계 · 구현 전 | [기획 시안](projects/shiftmate/docs/demo/README.md) | [기획 PDF](projects/shiftmate/docs/portfolio/portfolio.pdf) | [개발 노트](projects/shiftmate/NOTES.md) |
-| [동네 빌림](projects/rental/README.md) | 팀 프로젝트 | [실행 화면](projects/rental/docs/demo/README.md) | [PDF](projects/rental/docs/portfolio/portfolio.pdf) | [개발 노트](projects/rental/NOTES.md) |
-| [A/S 접수 관리](projects/service/README.md) | 개인 프로젝트 · 로컬 실행 | [실행 화면](projects/service/docs/demo/README.md) | [PDF](projects/service/docs/portfolio/portfolio.pdf) | [개발 노트](projects/service/NOTES.md) |
-| [매장 방문자 수 집계](projects/vision/README.md) | 2024 졸업작품 | [실행 화면](projects/vision/docs/demo/README.md) | [PDF](projects/vision/docs/portfolio/portfolio.pdf) | [개발 노트](projects/vision/NOTES.md) |
+| [동네 빌림](projects/rental/README.md) | 팀 / 실제 격리 실행 | [후기·찜·로컬 결제](projects/rental/docs/demo/README.md) | [웹 서비스 사례집 · 8쪽](projects/rental/docs/portfolio/portfolio.pdf) | [설계 판단](projects/rental/NOTES.md) |
+| [A/S 접수 관리](projects/service/README.md) | 개인 / SQLite 격리 실행 | [접수·사진 유지·집계](projects/service/docs/demo/README.md) | [업무 시스템 사례집 · 8쪽](projects/service/docs/portfolio/portfolio.pdf) | [파일과 데이터](projects/service/NOTES.md) |
+| [매장 방문자 수 집계](projects/vision/README.md) | 졸업작품 / 보존 영상 실행 | [탐지·통계](projects/vision/docs/demo/README.md) | [기술 연구 사례집 · 7쪽](projects/vision/docs/portfolio/portfolio.pdf) | [추적 및 검증 한계](projects/vision/NOTES.md) |
+| [영화 목록 웹](projects/movie/README.md) | 개인 실습 / 실제 격리 실행 | [CRUD·SQL 페이징](projects/movie/docs/demo/README.md) | [개발 실습 기록 · 6쪽](projects/movie/docs/portfolio/portfolio.pdf) | [MVC 및 파일 처리](projects/movie/NOTES.md) |
+| [ShiftMate](projects/shiftmate/README.md) | 기획 단계 · 구현 전 | [AI 생성 기획 시안](projects/shiftmate/docs/demo/README.md) | [제품 기획서 · 6쪽](projects/shiftmate/docs/portfolio/portfolio.pdf) | [설계 예정 및 검증 계획](projects/shiftmate/NOTES.md) |
 
-추가 웹 실습: [영화 목록 웹 | 4stepProject](projects/movie/README.md) · [실행 자료](projects/movie/docs/demo/README.md)
+## 자료 기준
 
-팀 저장소와 개인 프로젝트 원본 코드는 각 기존 GitHub 저장소에 그대로 유지됩니다.
+- 실제 시연 이미지와 GIF·MP4는 2026.12.30 클라우드 격리 실행 및 기존 실제 시연에서 발췌했습니다. 테스트 데이터 또는 식별 정보를 가린 화면을 사용했습니다.
+- 다이어그램은 소스 코드와 설계 판단을 알아보기 쉽게 정리한 설명 자료이며 실제 화면과 구분합니다.
+- ShiftMate는 실제 팀 구현 전이며 기획 시안만 사용했습니다. 원본 코드, 팀 저장소 및 운영 데이터는 변경하지 않았습니다.
+- 각 프로젝트에서 실행 조건, 확인된 문제, 미검증 범위를 함께 확인할 수 있습니다.
