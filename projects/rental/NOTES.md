@@ -21,3 +21,10 @@
 소유자 대여 승인 이후 결제를 진행하고 서버가 주문 정보와 금액을 확인하여 토스페이먼츠 테스트 결제 승인 API를 연동합니다. 승인 결과에 따라 대여 상태가 변경됩니다.
 
 [후기 PR](https://github.com/CBY000724/share-platform/pull/144) · [찜 PR](https://github.com/CBY000724/share-platform/pull/130) · [결제 관련 커밋](https://github.com/CBY000724/share-platform/commit/2cedd10691e97a613911fcdbfed301684208cb06)
+
+## 담당 코드 바로 보기
+
+- [후기 서비스](https://github.com/CBY000724/share-platform/blob/feature/review-new/project/src/main/java/com/example/project/review/service/ReviewService.java)
+- [기간별 조회 JavaScript](https://github.com/CBY000724/share-platform/blob/feature/review-new/project/src/main/resources/static/js/review/review-summary.js)
+- [테스트 결제 서비스](https://github.com/CBY000724/share-platform/blob/feature/review-new/project/src/main/java/com/example/project/payment/service/RentalPaymentService.java)
+- [담당 브랜치](https://github.com/CBY000724/share-platform/tree/feature/review-new)
