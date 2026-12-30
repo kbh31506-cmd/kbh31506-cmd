@@ -70,8 +70,6 @@
 
 ## 🔍 문제 해결 기록
 
-아래 항목을 클릭하면 문제 상황과 해결 방법을 확인할 수 있습니다.
-
 <details><summary><b>ShiftMate:</b> 자정을 넘겨 근무할 때 근무시간 계산 (설계) <sub>상세 보기 ▾</sub></summary>
 <p>월요일 22시 출근과 화요일 02시 퇴근처럼 자정을 넘기는 근무시간을 정확히 산정하도록 날짜를 포함한 시각 차이에서 휴게시간을 빼는 방식으로 설계했습니다.</p>
 <p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/shiftmate/NOTES.md">개발 노트 보기 →</a></p>
