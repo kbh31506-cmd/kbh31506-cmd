@@ -6,7 +6,9 @@
 
 [팀 저장소](https://github.com/CBY000724/share-platform) · [실행 화면](docs/demo/README.md) · [포트폴리오 PDF](docs/portfolio/portfolio.pdf) · [개발 노트](NOTES.md)
 
-![찜 목록 실제 화면](docs/demo/cover.jpg)
+![내가 작성한 후기 실제 화면](docs/demo/cover.jpg)
+
+기존 팀 시연 영상에서 확인한 후기 목록입니다. 화면의 예시 계정 식별정보를 가렸습니다.
 
 ## 담당 기능
 

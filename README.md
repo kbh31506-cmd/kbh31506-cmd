@@ -11,6 +11,6 @@
 | [ShiftMate](projects/shiftmate/README.md) | 팀 개발 진행 중 | [프로토타입 실행 화면](projects/shiftmate/docs/demo/README.md) | [PDF](projects/shiftmate/docs/portfolio/portfolio.pdf) | [개발 노트](projects/shiftmate/NOTES.md) |
 | [동네 빌림](projects/rental/README.md) | 팀 프로젝트 | [실행 화면](projects/rental/docs/demo/README.md) | [PDF](projects/rental/docs/portfolio/portfolio.pdf) | [개발 노트](projects/rental/NOTES.md) |
 | [A/S 접수 관리](projects/service/README.md) | 개인 프로젝트 · 로컬 실행 | [실행 화면](projects/service/docs/demo/README.md) | [PDF](projects/service/docs/portfolio/portfolio.pdf) | [개발 노트](projects/service/NOTES.md) |
-| [매장 방문자 수 집계](projects/vision/README.md) | 2024 졸업작품 | [처리 흐름](projects/vision/docs/demo/README.md) | [PDF](projects/vision/docs/portfolio/portfolio.pdf) | [개발 노트](projects/vision/NOTES.md) |
+| [매장 방문자 수 집계](projects/vision/README.md) | 2024 졸업작품 | [실행 화면](projects/vision/docs/demo/README.md) | [PDF](projects/vision/docs/portfolio/portfolio.pdf) | [개발 노트](projects/vision/NOTES.md) |
 
 팀 저장소와 개인 프로젝트 원본 코드는 각 기존 GitHub 저장소에 그대로 유지됩니다.

@@ -4,9 +4,11 @@
 
 영상에서 사람을 탐지하고 연속 프레임의 경계 상자를 비교해 객체 ID를 이어가는 시스템입니다. 탐지 인원과 체류시간을 통계 창에 표시합니다.
 
-[원본 소스 저장소](https://github.com/kbh31506-cmd/Graduation_Project) · [처리 흐름](docs/demo/README.md) · [포트폴리오 PDF](docs/portfolio/portfolio.pdf) · [개발 노트](NOTES.md)
+[원본 소스 저장소](https://github.com/kbh31506-cmd/Graduation_Project) · [실제 실행 화면](docs/demo/README.md) · [포트폴리오 PDF](docs/portfolio/portfolio.pdf) · [개발 노트](NOTES.md)
 
-![처리 흐름 설명도](docs/demo/cover.jpg)
+![YOLOv4 실제 탐지 출력 (인물 식별 영역 가림)](docs/demo/cover.jpg)
+
+![동일 프레임의 실제 통계창](docs/demo/statistics.png)
 
 ## 구현 환경
 
@@ -22,7 +24,7 @@ Python / Jupyter Notebook / YOLOv4 / OpenCV / IoU / Pillow
 
 ## 검증 범위
 
-졸업논문·전시 자료와 Python/Jupyter 원본 후보를 대조한 기록이 있으며 기존 영상 일부 프레임에서 탐지와 통계 창 생성이 확인됐습니다. 전시 당일 코드와 정확한 일치 여부, 현재 카메라 환경, 장시간 추적과 5분 통계의 정확성은 확인되지 않았습니다. 초기 C++ 얼굴·눈·전신 탐지 실습은 이 졸업작품의 Python 구현과 구분합니다.
+졸업논문·전시 자료와 Python/Jupyter 원본 후보를 대조한 기록이 있습니다. 2026-12-30 클라우드에서 Untitled43.ipynb 원본 후보와 보존된 MP4 영상을 사용해 OpenCV 4.10 CPU로 연속 5개 프레임의 사람 탐지와 Pillow 통계창 출력을 확인했습니다. 입력 경로와 GUI 출력 캡처 방식만 클라우드 환경에 맞췄으며 탐지·IoU·통계 로직은 변경하지 않았습니다. 5번째 프레임의 통계창은 현재 객체 기록 10개를 표시했습니다. 이는 고유 방문자 누적 수 또는 정확도 측정값이 아닙니다. 전시 당일 코드와 정확한 일치 여부, 현재 카메라 환경, 장시간 추적과 5분 통계의 정확성은 확인되지 않았습니다. 초기 C++ 얼굴·눈·전신 탐지 실습은 이 졸업작품의 Python 구현과 구분합니다.
 
-원본 후보 소스와 실행 준비 자료는 별도 저장소에 정리했습니다. 이 페이지의 그림은 처리 흐름 설명도이며 실제 실행 화면이 아닙니다.
+원본 후보 소스와 실행 준비 자료는 별도 저장소에 정리했습니다. 위 이미지는 새로 실행한 원본 후보의 실제 출력이며, 입력 영상 원본은 공개하지 않았습니다.
 

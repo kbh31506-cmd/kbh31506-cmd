@@ -6,7 +6,9 @@
 
 [소스 저장소](https://github.com/kbh31506-cmd/moonProject1) · [실행 화면](docs/demo/README.md) · [포트폴리오 PDF](docs/portfolio/portfolio.pdf) · [개발 노트](NOTES.md)
 
-![접수 및 처리 현황](docs/demo/cover.jpg)
+![접수 및 처리 현황 실제 화면](docs/demo/status-summary.png)
+
+기존 로컬 실행 기록의 예시 데이터 (전체 3건, 처리중 2건, 처리완료 1건)입니다.
 
 ## 주요 기능
 
