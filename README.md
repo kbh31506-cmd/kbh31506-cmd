@@ -1,6 +1,6 @@
 # 문승현 | 개발 프로젝트 자료
 
-[GitHub 프로필](https://github.com/kbh31506-cmd) · [통합 포트폴리오 PDF (16쪽)](portfolio.pdf)
+[GitHub 프로필](https://github.com/kbh31506-cmd) · [통합 포트폴리오 PDF (17쪽)](portfolio.pdf)
 
 개발 프로젝트별로 실제 구현 내용, 소스와 화면, 문제 해결 및 검증 범위를 확인할 수 있습니다. 통합 PDF는 전반적인 역량을 짧게 파악할 수 있도록 구성했고, 개별 PDF는 프로젝트에 따라 서비스 사례집·업무 기록·기술 연구·웹 실습·기획서 형태로 구분했습니다.
 
@@ -8,11 +8,11 @@
 
 | 프로젝트 | 상태 | 실행 화면 / 영상 | 사례집 | 개발 노트 |
 | --- | --- | --- | --- | --- |
-| [동네 빌림](projects/rental/README.md) | 팀 / 실제 격리 실행 | [후기·찜·로컬 결제](projects/rental/docs/demo/README.md) | [웹 서비스 사례집 · 8쪽](projects/rental/docs/portfolio/portfolio.pdf) | [설계 판단](projects/rental/NOTES.md) |
+| [동네 빌림](projects/rental/README.md) | 팀 / 실제 격리 실행 | [후기·찜·로컬 결제](projects/rental/docs/demo/README.md) | [웹 서비스 사례집 · 9쪽](projects/rental/docs/portfolio/portfolio.pdf) | [설계 판단](projects/rental/NOTES.md) |
 | [A/S 접수 관리](projects/service/README.md) | 개인 / SQLite 격리 실행 | [접수·사진 유지·집계](projects/service/docs/demo/README.md) | [업무 시스템 사례집 · 8쪽](projects/service/docs/portfolio/portfolio.pdf) | [파일과 데이터](projects/service/NOTES.md) |
 | [매장 방문자 수 집계](projects/vision/README.md) | 졸업작품 / 보존 영상 실행 | [탐지·통계](projects/vision/docs/demo/README.md) | [기술 연구 사례집 · 7쪽](projects/vision/docs/portfolio/portfolio.pdf) | [추적 및 검증 한계](projects/vision/NOTES.md) |
 | [영화 목록 웹](projects/movie/README.md) | 개인 실습 / 실제 격리 실행 | [CRUD·SQL 페이징](projects/movie/docs/demo/README.md) | [개발 실습 기록 · 6쪽](projects/movie/docs/portfolio/portfolio.pdf) | [MVC 및 파일 처리](projects/movie/NOTES.md) |
-| [ShiftMate](projects/shiftmate/README.md) | 기획 단계 · 구현 전 | [AI 생성 기획 시안](projects/shiftmate/docs/demo/README.md) | [제품 기획서 · 6쪽](projects/shiftmate/docs/portfolio/portfolio.pdf) | [설계 예정 및 검증 계획](projects/shiftmate/NOTES.md) |
+| [ShiftMate](projects/shiftmate/README.md) | 기획 단계 · 구현 전 | [AI 생성 기획 시안](projects/shiftmate/docs/demo/README.md) | [제품 기획서 · 7쪽](projects/shiftmate/docs/portfolio/portfolio.pdf) | [설계 예정 및 검증 계획](projects/shiftmate/NOTES.md) |
 
 ## 자료 기준
 

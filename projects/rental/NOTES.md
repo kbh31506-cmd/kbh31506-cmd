@@ -72,4 +72,8 @@ develop 원본을 Java 25, Spring Boot 4.1.2, Gradle 9.8.2로 빌드하여 H2 �
 
 준비 요청부터 현재 대여 상태와 권한을 검증하고, 서버가 보관한 주문 및 금액을 대조합니다. 승인 요청의 결제 완료 여부를 확인하여 재승인을 방지하며, 불확실한 승인 결과의 조회 경로도 코드에 있습니다. 실제 시연은 H2 로컬 결제에서 6,000원 정상 요청과 위조 요청(409)을 비교했습니다. 외부 API를 호출한 결과나 실결제 성공을 주장하지 않습니다.
 
+![기존 시연의 실제 토스 테스트 결제창](docs/demo/original-presentation/toss-test-payment-window.png)
+
+2026.12.31 원본 재실행에서 결제 전 확인창과 6,000원 주문 준비(HTTP 200)는 확인했지만 외부 토스 SDK/API 연결 오류로 결제수단 선택창을 새로 캡처하지 못했습니다. 위 이미지는 기존 발표자료 49쪽의 실제 테스트 결제창이며, 새 실행이나 실제 결제 성공으로 해석하지 않습니다.
+
 [결제 서비스](https://github.com/CBY000724/share-platform/blob/47bb994518833472413a65fc5598ebfe2b4dd292/project/src/main/java/com/example/project/payment/service/RentalPaymentService.java#L50-L159)

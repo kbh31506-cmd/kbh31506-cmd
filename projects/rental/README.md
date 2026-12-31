@@ -61,6 +61,12 @@ H2 시연 모드에서 소유자 승인 이후 결제 대기 화면을 확인하
 
 ![소유자 승인 후 결제 대기 실제 화면](docs/demo/runtime-20261230/rental_payment_wait_test.png)
 
+### 토스페이먼츠 테스트 결제창 (기존 실제 시연)
+
+![토스페이먼츠 테스트 결제창 6,000원](docs/demo/original-presentation/toss-test-payment-window.png)
+
+기존 팀 발표자료 49쪽에서 추출한 실제 테스트 결제창입니다. 6,000원 대여 주문의 결제수단 선택 화면이며, 실제 결제는 하지 않았습니다. 2026.12.31 별도 재실행에서는 결제 전 확인창과 로컬 주문 준비까지 확인했지만 외부 토스 SDK/API 연결 오류로 해당 창을 새로 캡처하지 못했습니다.
+
 ## 기술
 
 Java / Spring MVC / Thymeleaf / Spring Data JPA / Hibernate / H2(개발·테스트)
