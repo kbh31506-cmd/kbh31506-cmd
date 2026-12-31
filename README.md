@@ -12,9 +12,9 @@
 
 ## 👤 About Me
 
-- **Java · Spring Boot**로 사용자 요청을 처리하고, 데이터베이스의 조회 결과를 웹 화면에 연결합니다.
-- 반납된 대여 건의 후기 작성 조건과 기간별 평점을 구현하고, 결제 주문·금액 검증 및 토스페이먼츠 승인 API 연동 흐름을 구성했습니다.
-- Django 개인 프로젝트의 수리 접수·사진 관리와 Python 졸업작품의 영상 탐지·통계 출력을 구현했습니다.
+- **Java · Spring Boot**를 중심으로 사용자 요청을 처리하고, 데이터베이스에서 조회한 정보를 웹 화면에 표시하는 기능을 개발해 왔습니다.
+- 동네 빌림 팀 프로젝트에서 후기 작성 조건과 기간별 평점 조회를 구현하고, 결제 주문·금액 검증 및 토스페이먼츠 승인 API 연동 코드를 작성했습니다.
+- 개인 프로젝트에서는 Django로 수리 접수와 첨부 사진을 관리하고, 졸업작품에서는 Python으로 영상 속 사람을 탐지해 통계를 출력했습니다.
 
 ## 🛠️ Tech Stack
 
@@ -30,7 +30,7 @@
 
 ## 📂 Projects
 
-<p align="center"><sub>동네 빌림·A/S·졸업작품은 실제 실행 자료이며, ShiftMate는 기획 단계입니다.</sub></p>
+<p align="center"><sub>동네 빌림, A/S, 졸업작품은 실제 실행 화면입니다. ShiftMate는 기획 단계입니다.</sub></p>
 <table align="center">
 <tr>
 <td align="center" valign="top" width="50%">
@@ -59,7 +59,7 @@
 <td align="center" valign="top" width="50%">
 <p align="center"><b><a href="https://github.com/kbh31506-cmd/Graduation_Project">매장 방문자 집계</a></b><br><sub>졸업작품 · 컴퓨터 비전</sub></p>
 <p align="center"><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/docs/demo/README.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/16103262b5b745c9f66980645e8f8f17b9268b8b/projects/vision/docs/demo/cover.jpg" alt="YOLOv4 실제 탐지 화면 (클라우드 재실행)" width="96%"></a></p>
-<p align="center"><b>실시간 웹카메라 영상 기반 집계</b><br><sub>YOLOv4 사람 탐지 · IoU로 ID 연결<br>탐지 인원과 체류시간 표시</sub></p>
+<p align="center"><b>영상 기반 방문자 집계</b><br><sub>YOLOv4 사람 탐지 · IoU로 ID 연결<br>탐지 기록 수와 경과 시간 표시</sub></p>
 <p align="center"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-python.svg" alt="Python" height="23"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-opencv.svg" alt="OpenCV" height="23"></p>
 <p align="center"><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/docs/demo/README.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/efd77a6db2a0c13102c4f4355f240346bdf308db/assets/icons/go-test.svg" alt="실행 화면" height="26"></a> <a href="https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@16103262b5b745c9f66980645e8f8f17b9268b8b/projects/vision/docs/portfolio/portfolio.pdf"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/d63c4ae1685597685d4a0cad09efa0d15663722f/assets/icons/go-portfolio-vision.svg" alt="포트폴리오 PDF" height="26"></a> <a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/NOTES.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/db7b95b8bac6215988f94f5df469453ba6226bc0/assets/icons/go-notes.svg" alt="개발 노트" height="26"></a></p>
 </td>
@@ -71,30 +71,30 @@
 ## 🔍 문제 해결 기록
 
 <details><summary><b>ShiftMate:</b> 자정을 넘겨 근무할 때 근무시간 계산 (설계) <sub>상세 보기 ▾</sub></summary>
-<p>월요일 22시 출근과 화요일 02시 퇴근처럼 자정을 넘기는 근무시간을 정확히 산정하도록 날짜를 포함한 시각 차이에서 휴게시간을 빼는 방식으로 설계하고 있습니다.</p>
+<p>월요일 22시부터 화요일 02시까지 근무하면 날짜가 바뀝니다. 출퇴근 날짜와 시각을 함께 기록하고, 두 시점의 차이에서 휴게시간을 빼도록 설계하고 있습니다.</p>
 <p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/shiftmate/NOTES.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/43a6325c0f5ceb939565bceb045c030bf2e190bd/assets/icons/text-notes.svg" alt="개발 노트 보기 →" height="22"></a></p>
 </details>
 <details><summary><b>동네 빌림:</b> 후기 조회 기간을 빠르게 바꾸면 이전 결과가 표시되는 문제 <sub>상세 보기 ▾</sub></summary>
-<p>최근 30일을 누른 뒤 6개월을 선택했을 때 먼저 보낸 응답이 늦게 올 수 있어, 마지막 요청의 결과만 평점과 후기 수에 반영하도록 처리했습니다.</p>
+<p>최근 30일을 선택한 뒤 바로 6개월로 바꾸면 이전 응답이 최신 결과를 덮어쓸 수 있습니다. 요청 순번을 비교해 마지막으로 선택한 기간의 평점과 후기 수, 목록만 반영하도록 구현했습니다.</p>
 <p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/rental/NOTES.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/43a6325c0f5ceb939565bceb045c030bf2e190bd/assets/icons/text-notes.svg" alt="개발 노트 보기 →" height="22"></a></p>
 </details>
 <details><summary><b>A/S 접수 관리:</b> 처리 상태를 바꿔도 기존 사진을 유지하는 방법 <sub>상세 보기 ▾</sub></summary>
-<p>처리 상태만 변경하는 경우 기존 첨부 파일의 경로를 유지하고, 새 사진을 첨부할 때만 경로를 교체합니다.</p>
+<p>처리 상태만 바꿀 때 새 사진이 없으면 기존 첨부 경로를 유지하고, 새 파일이 제출된 경우에만 경로를 변경하도록 구현했습니다.</p>
 <p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/service/NOTES.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/43a6325c0f5ceb939565bceb045c030bf2e190bd/assets/icons/text-notes.svg" alt="개발 노트 보기 →" height="22"></a></p>
 </details>
 <details><summary><b>졸업작품:</b> 영상 속 같은 사람의 기록을 이어가는 방법 <sub>상세 보기 ▾</sub></summary>
-<p>이전 프레임과 현재 프레임의 경계 상자를 IoU로 비교해 객체 ID와 체류시간 기록을 이어가는 방식을 구현했습니다.</p>
+<p>이전 프레임과 현재 프레임의 경계 상자가 겹치는 정도(IoU)를 비교해 객체 ID와 경과 시간 기록을 이어가도록 구현했습니다.</p>
 <p><a href="https://github.com/kbh31506-cmd/Graduation_Project"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/43a6325c0f5ceb939565bceb045c030bf2e190bd/assets/icons/text-project-detail.svg" alt="프로젝트 상세 보기 →" height="22"></a></p>
 </details>
 
 ## 📚 Additional Work
 
-- [4stepProject](https://github.com/kbh31506-cmd/4stepProject) · Spring Boot, MyBatis, H2 기반 영화 목록 웹 실습. GitHub Actions 및 클라우드 빌드, 영화 등록·수정·조회와 SQL 페이징을 실제 확인했습니다. [실행 자료](https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/movie/README.md)
+- [4stepProject](https://github.com/kbh31506-cmd/4stepProject) · Spring Boot, MyBatis, H2로 영화 목록 웹을 구현했습니다. GitHub Actions로 테스트와 빌드를 실행하고, 별도 환경에서 등록·수정·조회 및 SQL 페이징 동작을 확인했습니다. [실행 자료](https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/movie/README.md)
 - [전체 저장소 보기 →](https://github.com/kbh31506-cmd?tab=repositories)
 
 ## 📌 Currently
 
-- ShiftMate 팀 프로젝트 기획 및 출퇴근·근태, 업무 인수인계 설계
+- ShiftMate 팀 프로젝트 기획: 출퇴근·근태와 업무 인수인계 설계
 - 기존 프로젝트의 실행 자료와 문제 해결 과정 정리
 
 <hr>
