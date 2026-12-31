@@ -30,11 +30,11 @@
 
 ## 📂 Projects
 
-<p align="center"><sub>동네 빌림, A/S, 졸업작품은 실제 실행 화면입니다. ShiftMate는 기획 단계입니다.</sub></p>
+<p align="center"><sub>동네 빌림, A/S, 졸업작품은 실제 실행 화면입니다. ShiftMate는 개발 예정 프로젝트입니다.</sub></p>
 <table align="center">
 <tr>
 <td align="center" valign="top" width="50%">
-<p align="center"><b><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/shiftmate/README.md">ShiftMate</a></b><br><sub>4차 팀 프로젝트 · 웹·앱 · 기획 단계</sub></p>
+<p align="center"><b><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/shiftmate/README.md">ShiftMate</a></b><br><sub>4차 팀 프로젝트 · 웹·앱 · 개발 예정</sub></p>
 <p align="center"><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/shiftmate/docs/demo/README.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/9ae4850233c22398e36069fc92dcaa5d850b7b59/projects/shiftmate/docs/concept/shiftmate-ai-concept.jpg" alt="ShiftMate 기획 시안 (AI 생성 시안 · 구현 전)" width="96%"></a></p>
 <p align="center"><b>매장 근무 관리 (구현 예정)</b><br><sub>GPS·QR 출퇴근 및 정정 승인<br>교대 업무 체크리스트와 인수인계<br>AI 생성 시안 · 구현 전</sub></p>
 <p align="center"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-spring.svg" alt="Spring Boot" height="23"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-flutter.svg" alt="Flutter" height="23"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-dart.svg" alt="Dart" height="23"></p>
@@ -70,10 +70,6 @@
 
 ## 🔍 문제 해결 기록
 
-<details><summary><b>ShiftMate:</b> 자정을 넘겨 근무할 때 근무시간 계산 (설계) <sub>상세 보기 ▾</sub></summary>
-<p>월요일 22시부터 화요일 02시까지 근무하면 날짜가 바뀝니다. 출퇴근 날짜와 시각을 함께 기록하고, 두 시점의 차이에서 휴게시간을 빼도록 설계하고 있습니다.</p>
-<p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/shiftmate/NOTES.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/43a6325c0f5ceb939565bceb045c030bf2e190bd/assets/icons/text-notes.svg" alt="개발 노트 보기 →" height="22"></a></p>
-</details>
 <details><summary><b>동네 빌림:</b> 후기 조회 기간을 빠르게 바꾸면 이전 결과가 표시되는 문제 <sub>상세 보기 ▾</sub></summary>
 <p>최근 30일을 선택한 뒤 바로 6개월로 바꾸면 이전 응답이 최신 결과를 덮어쓸 수 있습니다. 요청 순번을 비교해 마지막으로 선택한 기간의 평점과 후기 수, 목록만 반영하도록 구현했습니다.</p>
 <p><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/rental/NOTES.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/43a6325c0f5ceb939565bceb045c030bf2e190bd/assets/icons/text-notes.svg" alt="개발 노트 보기 →" height="22"></a></p>
@@ -94,7 +90,7 @@
 
 ## 📌 Currently
 
-- ShiftMate 팀 프로젝트 기획: 출퇴근·근태와 업무 인수인계 설계
+- ShiftMate 팀 프로젝트 개발 예정: 출퇴근·근태와 업무 인수인계
 - 기존 프로젝트의 실행 자료와 문제 해결 과정 정리
 
 <hr>
