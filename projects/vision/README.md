@@ -6,7 +6,7 @@
 
 [원본 소스](https://github.com/kbh31506-cmd/Graduation_Project) · [실제 실행 화면](docs/demo/README.md) · [포트폴리오 PDF](docs/portfolio/portfolio.pdf) · [개발 노트](NOTES.md)
 
-![보존 영상 500번째 프레임 실제 출력 — 전체 영상 모자이크](docs/demo/runtime-20261230/frame-0500.jpg)
+![보존 영상 500번째 프레임 실제 출력](docs/demo/runtime-20261230/frame-0500.jpg)
 
 ## 실행 검증
 
@@ -16,7 +16,7 @@
 
 ![실제 탐지 및 통계 출력 GIF](docs/demo/runtime-20261230/detection.gif)
 
-[실제 MP4 발췌(약 14초)](docs/demo/runtime-20261230/detection.mp4) · 입력 영상 모든 픽셀에 모자이크 처리, 경계 상자·시간·통계는 실제 출력.
+[실제 MP4 발췌(약 14초)](docs/demo/runtime-20261230/detection.mp4) · 2026.12.31 같은 영상과 원본 코드로 다시 실행한 실제 탐지·통계 출력이며, 무료 사용 영상(사용자 확인)을 그대로 사용했습니다.
 
 ## 기술 스택과 구조
 
@@ -43,7 +43,7 @@ Python · Jupyter Notebook · OpenCV DNN · YOLOv4 · NumPy · Pillow
 
 ## 실제 통계 출력
 
-![초기 5프레임 실행의 탐지 출력, 식별 영역 가림](docs/demo/cover.jpg)
+![전체 재실행의 5번째 프레임 실제 탐지 출력](docs/demo/cover.jpg)
 
 ![같은 검증에서 5번째 프레임의 실제 통계창](docs/demo/statistics.png)
 
