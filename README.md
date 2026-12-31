@@ -4,7 +4,7 @@
 
 <p><b>Java · Spring Boot 중심의 웹 개발자</b></p>
 
-<p align="center"><a href="https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@8ffd512eb58298bcceb80fff3e8642c4b8bf60ad/portfolio.pdf"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/d63c4ae1685597685d4a0cad09efa0d15663722f/assets/icons/go-pdf.svg" alt="포트폴리오 PDF" height="24"></a> &nbsp;<a href="#projects"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/db7b95b8bac6215988f94f5df469453ba6226bc0/assets/icons/go-projects.svg" alt="프로젝트" height="24"></a> &nbsp;<a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/README.md#프로젝트-자료"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/efd77a6db2a0c13102c4f4355f240346bdf308db/assets/icons/go-test.svg" alt="실행 화면" height="24"></a> &nbsp;<a href="#문제-해결-기록"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/db7b95b8bac6215988f94f5df469453ba6226bc0/assets/icons/go-notes.svg" alt="개발 노트" height="24"></a></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@16103262b5b745c9f66980645e8f8f17b9268b8b/portfolio.pdf"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/d63c4ae1685597685d4a0cad09efa0d15663722f/assets/icons/go-pdf.svg" alt="포트폴리오 PDF" height="24"></a> &nbsp;<a href="#projects"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/db7b95b8bac6215988f94f5df469453ba6226bc0/assets/icons/go-projects.svg" alt="프로젝트" height="24"></a> &nbsp;<a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/README.md#프로젝트-자료"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/efd77a6db2a0c13102c4f4355f240346bdf308db/assets/icons/go-test.svg" alt="실행 화면" height="24"></a> &nbsp;<a href="#문제-해결-기록"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/db7b95b8bac6215988f94f5df469453ba6226bc0/assets/icons/go-notes.svg" alt="개발 노트" height="24"></a></p>
 
 </div>
 
@@ -58,10 +58,10 @@
 </td>
 <td align="center" valign="top" width="50%">
 <p align="center"><b><a href="https://github.com/kbh31506-cmd/Graduation_Project">매장 방문자 집계</a></b><br><sub>졸업작품 · 컴퓨터 비전</sub></p>
-<p align="center"><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/docs/demo/README.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/9ae4850233c22398e36069fc92dcaa5d850b7b59/projects/vision/docs/demo/cover.jpg" alt="YOLOv4 실제 탐지 화면 (클라우드 재실행)" width="96%"></a></p>
+<p align="center"><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/docs/demo/README.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/16103262b5b745c9f66980645e8f8f17b9268b8b/projects/vision/docs/demo/cover.jpg" alt="YOLOv4 실제 탐지 화면 (클라우드 재실행)" width="96%"></a></p>
 <p align="center"><b>실시간 웹카메라 영상 기반 집계</b><br><sub>YOLOv4 사람 탐지 · IoU로 ID 연결<br>탐지 인원과 체류시간 표시</sub></p>
 <p align="center"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-python.svg" alt="Python" height="23"> <img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/portfolio-data/assets/icons/tech-opencv.svg" alt="OpenCV" height="23"></p>
-<p align="center"><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/docs/demo/README.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/efd77a6db2a0c13102c4f4355f240346bdf308db/assets/icons/go-test.svg" alt="실행 화면" height="26"></a> <a href="https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@8ffd512eb58298bcceb80fff3e8642c4b8bf60ad/projects/vision/docs/portfolio/portfolio.pdf"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/d63c4ae1685597685d4a0cad09efa0d15663722f/assets/icons/go-portfolio-vision.svg" alt="포트폴리오 PDF" height="26"></a> <a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/NOTES.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/db7b95b8bac6215988f94f5df469453ba6226bc0/assets/icons/go-notes.svg" alt="개발 노트" height="26"></a></p>
+<p align="center"><a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/docs/demo/README.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/efd77a6db2a0c13102c4f4355f240346bdf308db/assets/icons/go-test.svg" alt="실행 화면" height="26"></a> <a href="https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@16103262b5b745c9f66980645e8f8f17b9268b8b/projects/vision/docs/portfolio/portfolio.pdf"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/d63c4ae1685597685d4a0cad09efa0d15663722f/assets/icons/go-portfolio-vision.svg" alt="포트폴리오 PDF" height="26"></a> <a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/projects/vision/NOTES.md"><img src="https://raw.githubusercontent.com/kbh31506-cmd/kbh31506-cmd/db7b95b8bac6215988f94f5df469453ba6226bc0/assets/icons/go-notes.svg" alt="개발 노트" height="26"></a></p>
 </td>
 </tr>
 </table>
@@ -98,5 +98,5 @@
 - 기존 프로젝트의 실행 자료와 문제 해결 과정 정리
 
 <hr>
-<p align="center"><sub><a href="https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@8ffd512eb58298bcceb80fff3e8642c4b8bf60ad/portfolio.pdf">포트폴리오 PDF</a>　 ·　 <a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/README.md#프로젝트-자료">실행 화면</a>　 ·　 <a href="#문제-해결-기록">개발 노트</a></sub></p>
+<p align="center"><sub><a href="https://cdn.jsdelivr.net/gh/kbh31506-cmd/kbh31506-cmd@16103262b5b745c9f66980645e8f8f17b9268b8b/portfolio.pdf">포트폴리오 PDF</a>　 ·　 <a href="https://github.com/kbh31506-cmd/kbh31506-cmd/blob/portfolio-data/README.md#프로젝트-자료">실행 화면</a>　 ·　 <a href="#문제-해결-기록">개발 노트</a></sub></p>
 
